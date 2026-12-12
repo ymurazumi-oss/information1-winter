@@ -32,7 +32,7 @@
 <script>
 const E=(key,value,type=typeof value==='number'?'number':'text',options=[])=>({key,value,type,options});
 const lessons=[
- {number:3,title:'分岐と繰り返し',goal:'予想を立ててから、1行ずつ確かめよう。',items:[
+ {number:3,title:'分岐と繰り返し',goal:'予想を記述した後、1行ずつ実行して確認する。',items:[
   {title:'合否判定',concept:'条件分岐',question:'境界値60における判定',hint:'>= は境界の値を含む。',fields:[E('score',68),E('cut',60)],build:buildPass},
   {title:'1からnの合計',concept:'繰り返し',question:'終点・初期値・加算式の変更',hint:'初期値に、各回の加算が積み重なる。',fields:[E('n',5),E('initial',0),E('factor',1)],build:buildSumPlus},
   {title:'倍数だけ合計',concept:'反復＋分岐',question:'比較演算子による集計対象の違い',hint:'i % divisor が0と等しいか、等しくないかを調べる。',fields:[E('n',20),E('divisor',5),E('cmp','==','select',['==','!='])],build:buildMultipleSum}
