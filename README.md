@@ -1,16 +1,12 @@
 # 情報Ⅰ 冬期講習
 
-高1・高2を対象とする90分×4回の静的HTML教材。非プログラミング2回、プログラミング2回。
+90分×4回。授業画面は1単元ずつ、説明・演習・解説を切り替える。過去問は紙で配布し、教員用画面に公式PDFの印刷ページを集約。問題本文は転載しない。導入ラボは授業画面内で操作する。
 
-公開URL: https://ymurazumi-oss.github.io/information1-winter/
+公開: https://ymurazumi-oss.github.io/information1-winter/
 
-- lesson1.html / lesson2.html: 基礎説明と公式過去問の小問
-- lesson3.html / lesson4.html: プログラム表記の導入、配列・集計
-- practice.html: 自主課題
-- lab.html: 自作の導入例6種類をステップ実行
-- teacher-guide.html: 90分の進行表
-- sources.html: 出典と採用意図
+学習シートは各回の「印刷・準備」から印刷する。公式問題本文を含まず、確認用の説明・解答欄を収録。PDF版はoutput/pdf/。
 
-問題本文と図表は複製せず、大学入試センターの公式PDFへリンクする。解説と導入例は本教材で作成。個人情報の送信、アカウント、外部ライブラリ、保存機能は不要。
+計算検査: node tests/engine.test.mjs
+ブラウザ検査: PlaywrightとChromiumを用意して node tests/usability.cjs
 
-動作確認: `node tests/engine.test.mjs`。表示検証結果はVALIDATION.mdを参照。
+VALIDATION.mdに検証結果と限界を記載。
