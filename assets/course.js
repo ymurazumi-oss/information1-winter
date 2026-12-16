@@ -1,0 +1,2 @@
+'use strict';
+document.querySelectorAll('.mini-quiz').forEach(q=>q.querySelector('button').addEventListener('click',()=>{const selected=q.querySelector('input:checked'),feedback=q.querySelector('.feedback');if(!selected){feedback.textContent='選択肢を一つ選んでください。';return;}feedback.textContent=(selected.value===q.dataset.answer?'正解。':'もう一度確認。')+' '+q.dataset.reason;feedback.classList.toggle('correct',selected.value===q.dataset.answer);}));
