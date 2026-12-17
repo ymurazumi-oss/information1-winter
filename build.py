@@ -37,6 +37,8 @@ for id,program,title,day,prompt,answer in [
  ('even-extra','summer-1-3','配列の条件付き集計',4,'偶数の要素の合計を答えなさい。その後、条件式を変えて奇数の要素を合計しなさい。','4＋10＋8＝22。奇数の要素は7＋3＝10。')]:
  practice['units'].append(dict(id=id,program=program,title=title,type='lab',base='<p>授業で扱った処理を組み合わせて使う追加問題である。</p>',prompt=prompt,hint='条件に合う場合だけ、合計が更新される。',answer='<p>'+answer+'</p>',day=day))
 for n,u in enumerate(practice['units'],1):
+ 
+ if u['type']=='past' and u['prompt'].startswith('出典に示した'):u['prompt']=u['source']+'を解き、選んだ理由を記述しなさい。'
  u['ordinal']=n;u['day']=u.get('day',practiceDay.get(u['id'],5));u['intro']=LH.fromstring('<div>'+u['base']+'</div>').text_content();u['printPrompt']=u['prompt'].split('。')[0]+'。';u['level']='発展' if u['id'] in ['P04','P06','P08','max']else '復習'
 routes={u['id']:(f'lesson{l["number"]}.html'if l['number']else'practice.html')for l in lessons+[practice]for u in l['units']}
 for l in lessons+[practice]:l['routes']=routes
@@ -52,7 +54,7 @@ def doc(title,body,cls='',scripts=''):
  return f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{e(title)}｜情報Ⅰ 冬期講習</title><link rel="stylesheet" href="assets/workspace.css"><link rel="stylesheet" href="assets/classroom.css"></head><body class="{cls}">{body}{scripts}</body></html>'
 def write(name,title,body,cls='',scripts=''):(D/name).write_text(doc(title,body,cls,scripts))
 for l in lessons+[practice]:
- n=l['number'];title=('第'+str(n)+'回'if n else'自主課題')+' · '+l['title'];js=json.dumps(l,ensure_ascii=False).replace('</','<'+chr(92)+'/')
+ n=l['number'];title=('第'+str(n)+'回'if n else'自主課題')+(' · '+l['title'] if n else '');js=json.dumps(l,ensure_ascii=False).replace('</','<'+chr(92)+'/')
  body=f'''<header class="app-top"><a class="brand" href="index.html">情報Ⅰ 冬期講習</a><span>{e(title)}</span><button id="open-lab" class="text-button" type="button">DNCL全例題</button></header><main id="classroom" class="classroom"><div class="unit-bar"><div><p class="eyebrow" id="unit-count"></p><h1 id="unit-title"></h1></div><label class="unit-picker">単元<select id="unit-picker"></select></label></div><section id="unit-content" class="unit-content"></section><nav class="lesson-controls" aria-label="単元の移動"><button class="button secondary" id="previous">前の単元</button><span id="position" role="status"></span><button class="button" id="forward">次の単元</button></nav></main><dialog class="full-lab-dialog" id="lab-dialog"><div class="dialog-top"><h2>DNCL全例題</h2><button id="close-lab" class="button secondary">授業に戻る</button></div><div id="catalogue-mount"></div></dialog><div class="print-sheet" id="print-sheet"></div><script type="application/json" id="lesson-data">{js}</script>'''
  write(f'lesson{n}.html'if n else'practice.html',title,body,'classroom-page','<script type="module" src="assets/classroom.mjs"></script>')
 # Accepted black/white/red cover, now five sessions.
@@ -107,6 +109,6 @@ if path.exists():
 import re
 for page in D.glob('*.html'):
  text=page.read_text()
- text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261217-5\2',text)
- text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261217-5\2',text)
+ text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261217-7\2',text)
+ text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261217-7\2',text)
  page.write_text(text)

@@ -85,4 +85,4 @@ for(let line of built.code){line=line.replace(/\{\{(\w+)\}\}/g,(_,key)=>String(v
 if(/^Namae = /.test(line)){line='Namae = '+JSON.stringify('ABCDEFGHIJKL'.slice(0,String(values.types).split(',').length).split(''));}
 let m;if((m=line.match(/^(\s*)([^=]+・[^=]+) = (.+)$/))){for(const name of m[2].split('・'))lines.push(m[1]+name.trim()+' = '+m[3]);continue;}
 if((m=line.match(/^(\s*)(もし .+? ならば|そうでなければ) (.+)$/))){lines.push(m[1]+m[2]+':',m[1]+'    '+m[3]);}else lines.push(line);}
-return {id:`summer-${group}-${number}`,title:item.title.replace(/^問題\d+　/,''),group:['夏期講習：代入・分岐・繰り返し','夏期講習：配列','夏期講習：探索・待ち時間','夏期講習：探索・割当て'][group],code:lines.join('\n'),arrayBase:/原題/.test(item.title)&&group!==2?1:0,hint:item.hint,reference:built};}
+return {id:`summer-${group}-${number}`,title:item.title.replace(/^問題\d+　/,''),group:['夏期講習：代入・分岐・繰り返し','夏期講習：配列','夏期講習：探索・待ち時間','夏期講習：探索・割当て'][group],code:lines.join('\n'),arrayBase:/原題/.test(item.title)&&group!==2?1:0,question:item.question+'を調べなさい。実行前に出力を予想し、値や条件を一つ変更して違いを説明しなさい。',hint:item.hint,reference:built};}
