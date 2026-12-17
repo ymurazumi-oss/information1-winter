@@ -23,6 +23,6 @@ assert.deepEqual(out('x=60\nもしx>=60ならば:\n    表示する("合格")'),
 for(let seed=1;seed<=40;seed++){const values=Array.from({length:seed%7+1},(_,i)=>(seed*17+i*13)%47-20),max=Math.max(...values);for(const base of [0,1]){const code=`A=[${values}]\nbest=${base}\ni を ${base+1} から 要素数(A)-1+${base} まで繰り返す:\n    もし A[i] > A[best] ならば:\n        best=i\n表示する(best,A[best])`;assert.deepEqual(out(code,{arrayBase:base}),[`${values.indexOf(max)+base}, ${max}`]);}}
 assert.deepEqual(out('i を 0 から 1 まで繰り返す:\n    j を 0 から 2 まで繰り返す:\n        表示する(i,j)'),['0, 0','0, 1','0, 2','1, 0','1, 1','1, 2']);
 const{WINTER_PROGRAMS}=await import('../assets/winter-programs.mjs');
-const expected={assign:'5',branch:'合格',sum:'6',array:'3, 4',group:'27, 17',max:'3, 12',P01:'2, 1, 2, 717',P04:'3',free:'DNCL'};
+const expected={assign:'5',branch:'合格',sum:'6','array-total':'20',array:'3, 4',group:'27, 17',max:'3, 12',P01:'2, 1, 2, 717',P04:'3',free:'DNCL'};
 for(const ex of WINTER_PROGRAMS)assert.equal(out(ex.code,{arrayBase:ex.arrayBase,input:ex.input?.split(',').map(Number)??[]}).at(-1),expected[ex.id]);
 console.log(JSON.stringify({passed:true,cases:count,summerExamples:summer.length,winterPrograms:WINTER_PROGRAMS.length}));

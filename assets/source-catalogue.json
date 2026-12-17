@@ -13,7 +13,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=1",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honsiken_seikai.html",
     "source": "H26",
-    "利用区分": "授業"
+    "利用区分": "第1回授業"
   },
   {
     "ID": "N02",
@@ -61,7 +61,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=2",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_tuisaisiken_seikai.html",
     "source": "T25",
-    "利用区分": "授業"
+    "利用区分": "第1回授業"
   },
   {
     "ID": "N05",
@@ -77,7 +77,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=9",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_tuisaisiken_seikai.html",
     "source": "T25",
-    "利用区分": "授業"
+    "利用区分": "第2回授業"
   },
   {
     "ID": "N06",
@@ -93,7 +93,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=5",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_tuisaisiken_seikai.html",
     "source": "T25",
-    "利用区分": "授業"
+    "利用区分": "第2回授業"
   },
   {
     "ID": "N07",
@@ -109,7 +109,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=2146&f=abm00017593.pdf&n=2026_ok_27_joho1.pdf#page=1",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kako_shiken_jouhou/r8/r8_tuisaisiken_seikai.html",
     "source": "T26",
-    "利用区分": "授業"
+    "利用区分": "第1回授業"
   },
   {
     "ID": "N08",
@@ -125,7 +125,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=3",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honsiken_seikai.html",
     "source": "H26",
-    "利用区分": "授業"
+    "利用区分": "第1回授業"
   },
   {
     "ID": "N09",
@@ -173,7 +173,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=27",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r8/r8_honsiken_seikai.html",
     "source": "H26",
-    "利用区分": "授業"
+    "利用区分": "第2回授業"
   },
   {
     "ID": "N12",
@@ -237,7 +237,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=19",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_tuisaisiken_seikai.html",
     "source": "T25",
-    "利用区分": "授業"
+    "利用区分": "第5回授業"
   },
   {
     "ID": "P02",
@@ -253,7 +253,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=21",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_tuisaisiken_seikai.html",
     "source": "T25",
-    "利用区分": "授業"
+    "利用区分": "第5回授業"
   },
   {
     "ID": "P03",
@@ -285,7 +285,7 @@
     "問題URL": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=21",
     "公式正解案内": "https://www.dnc.ac.jp/kyotsu/kakomondai/r7/r7_honsiken_seikai.html",
     "source": "H25",
-    "利用区分": "授業（追加）"
+    "利用区分": "自主課題"
   },
   {
     "ID": "P05",
