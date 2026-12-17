@@ -1,4 +1,4 @@
-import {mountEditor,mountCatalogue} from './dncl-editor.mjs';import {setupPrint} from './print-handout.mjs';
+import {mountEditor,mountCatalogue} from './dncl-editor.mjs?v=20261217-5';import {setupPrint} from './print-handout.mjs?v=20261217-5';
 const data=JSON.parse(document.getElementById('lesson-data').textContent),$=s=>document.querySelector(s),content=$('#unit-content'),memory=new Map();const allUnits=data.units;let unit=0,editor=null,catalogue=null,ended=false;const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const state=()=>{const id=data.units[unit].id;if(!memory.has(id))memory.set(id,{memo:'',choice:null,checked:false,answer:false});return memory.get(id);};
 function save(){if(editor){state().editor=editor.getState();editor.destroy();editor=null;}const memo=$('#memo');if(memo)state().memo=memo.value;}

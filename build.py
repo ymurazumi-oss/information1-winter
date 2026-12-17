@@ -71,7 +71,7 @@ for i,l in enumerate(lessons):
 body+='''<h2>授業での操作</h2><p>最初に短い説明を読む。ラボはコードを編集したまま実行・1行実行・1行戻るを使える。入力データや追加機能は必要なときだけ開く。第3回では配列の説明や添字のクイズを先に扱わない。</p><h2>自主課題の扱い</h2><p>最小値探索は授業の必須範囲から外し、第5回後の発展課題へ移した。夏期講習27題はDNCL全例題から利用できる。全員へ一律に全題を課さない。</p><p><a href="problem-allocation.csv">問題割り振りCSV</a> ／ <a href="sources.html">出典</a></p></main><script>document.getElementById('guide-picker').addEventListener('change',function(){document.querySelectorAll('[data-guide]').forEach(s=>s.hidden=s.dataset.guide!==this.value);});</script>'''
 write('teacher-guide.html','教員用資料',body)
 with (D/'problem-allocation.csv').open('w',newline='',encoding='utf-8-sig')as f:
- w=csv.writer(f);w.writerow(['回','区分','問題ID','題材','出典','設問','PDFページ','配布セットページ','難度の扱い'])
+ w=csv.writer(f,lineterminator='\n');w.writerow(['回','区分','問題ID','題材','出典','設問','PDFページ','配布セットページ','難度の扱い'])
  for l in lessons+[practice]:
   for u in l['units']:w.writerow([l['number']or u['day'],'授業'if l['number']else'自主課題',u['id'],u['title'],u.get('source','導入練習・自作'),u.get('prompt',''),u.get('pages',''),','.join(map(str,u.get('packPages',[]))),u.get('level','基本')])
 # Source page and standalone lab.
@@ -102,3 +102,11 @@ if path.exists():
  for item in catalogue:
   n=assigned.get(item['ID'],0);item['利用区分']=f'第{n}回授業' if n else '自主課題'
  path.write_text(json.dumps(catalogue,ensure_ascii=False,indent=2))
+
+# Version browser entry points to avoid mixing cached earlier assets with current HTML.
+import re
+for page in D.glob('*.html'):
+ text=page.read_text()
+ text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261217-5\2',text)
+ text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261217-5\2',text)
+ page.write_text(text)

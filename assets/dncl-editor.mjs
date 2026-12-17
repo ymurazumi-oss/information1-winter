@@ -1,4 +1,4 @@
-import {runProgram} from './dncl-runtime.mjs';import {WINTER_PROGRAMS} from './winter-programs.mjs';import {SUMMER_LESSONS,summerProgram} from './summer-catalogue.mjs';
+import {runProgram} from './dncl-runtime.mjs?v=20261217-5';import {WINTER_PROGRAMS} from './winter-programs.mjs?v=20261217-5';import {SUMMER_LESSONS,summerProgram} from './summer-catalogue.mjs?v=20261217-5';
 export const PROGRAMS=[...WINTER_PROGRAMS,...SUMMER_LESSONS.flatMap((g,gi)=>g.items.map((_,i)=>{const {reference,...p}=summerProgram(gi,i);return p;}))];
 export const getProgram=id=>PROGRAMS.find(x=>x.id===(id==='P02'?'summer-1-6':id))||WINTER_PROGRAMS[0];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const display=v=>Array.isArray(v)?JSON.stringify(v):String(v);
