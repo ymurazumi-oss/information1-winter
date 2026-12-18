@@ -16,3 +16,5 @@
 .document-loaded:not(.changing-document) .paper-instruction,.document-loaded:not(.changing-document) .reader-guide,.document-loaded:not(.changing-document) .reader-toolbar{display:none}.reader-change{float:right;font-size:.8rem}.document-loaded .reader-status{padding-top:8px}.reader-pages{clear:both}
 
 .problem-zoom{width:min(1000px,calc(100vw - 24px));max-width:calc(100vw - 24px);height:calc(100dvh - 24px);max-height:calc(100dvh - 24px);padding:12px;overflow:auto}.problem-zoom>button{position:sticky;top:0;display:block;margin:0 0 10px auto;background:white;z-index:1}.problem-zoom>img{display:block;width:100%;height:auto}
+
+.with-editor #memo{height:65px;min-height:55px}.with-editor .memo-label{font-size:.8rem}.with-editor .minor{font-size:.7rem}.document .page{margin:28px 0;border-top:1px solid #bbb;padding-top:16px}.document pre{white-space:pre-wrap;background:#f5f5f5;padding:14px;font-size:14px;line-height:1.8}.document .lines{height:28px;border-bottom:1px solid #ddd}.document .source{font-size:.75rem;color:#555}.classroom-page .unit-intro{font-size:.9rem;line-height:1.8}

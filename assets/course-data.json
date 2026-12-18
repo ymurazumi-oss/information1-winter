@@ -1,434 +1,9 @@
 {
   "lessons": [
     {
-      "number": 1,
-      "title": "コンピュータとデジタル表現",
-      "category": "非プログラミング",
-      "goal": "機器の役割とデータの表現方法を説明できる。",
-      "timing": [
-        [
-          "導入・既習事項",
-          8
-        ],
-        [
-          "記憶装置 N01",
-          10
-        ],
-        [
-          "画像 N04",
-          15
-        ],
-        [
-          "休憩",
-          5
-        ],
-        [
-          "ビット数の確認・N07",
-          20
-        ],
-        [
-          "2進数・16進数 N08",
-          20
-        ],
-        [
-          "振り返り",
-          12
-        ]
-      ],
-      "units": [
-        {
-          "id": "N01",
-          "title": "主記憶・補助記憶",
-          "type": "past",
-          "source": "2026年 本試験 第1問 問1a",
-          "pages": "1",
-          "paperPages": "4",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=1",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-          "sourceKey": "H26",
-          "base": "<p>主記憶は実行中のデータを扱う場所、補助記憶はファイル等を保存する場所である。一般的なPCでは、主記憶に使うDRAMは高速だが電源を切ると内容を保持できず、SSDなどの補助記憶は電源を切っても保存内容を保持する。</p>",
-          "hint": "読み書きの速度と保存期間は、別の観点である。",
-          "answer": "<p class=\"answer-key\">第1問：ア＝0、イ＝3</p><p>主記憶との比較では、補助記憶の読み書きは低速で、大きなデータを長期保存する目的に用いる。速度・容量・保存期間をそれぞれ比較し、装置の役割と結び付ける。</p>",
-          "prompt": "補助記憶装置の速度と保存の目的をそれぞれ判断し、ア・イに当てはまるものを選びなさい。",
-          "ordinal": 1,
-          "printPrompt": "補助記憶装置の速度と保存の目的をそれぞれ判断し、ア・イに当てはまるものを選びなさい。",
-          "day": 1,
-          "intro": "主記憶は実行中のデータを扱う場所、補助記憶はファイル等を保存する場所である。一般的なPCでは、主記憶に使うDRAMは高速だが電源を切ると内容を保持できず、SSDなどの補助記憶は電源を切っても保存内容を保持する。",
-          "packPages": [
-            2
-          ]
-        },
-        {
-          "id": "N04",
-          "title": "ラスタ・ベクタ",
-          "type": "past",
-          "source": "2025年 追・再試験 第1問 問1b",
-          "pages": "2",
-          "paperPages": "5",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=2",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-          "sourceKey": "T25",
-          "base": "<p><strong>ラスタ</strong>は画素の集まり、<strong>ベクタ</strong>は線や図形の情報を使う表現である。写真ではラスタ、単純な図形や拡大して使う図ではベクタが適する場面がある。</p>",
-          "hint": "写真は画素の集まり、単純な図形は線や形の情報として表現できる。",
-          "answer": "<p class=\"answer-key\">第1問：イ＝2</p><p>写真の保存に適しているのは、ベクタ形式よりラスタ形式である。ベクタ形式は輪郭を数値から描き直せるため、単純な拡大で画素の角がそのまま目立つラスタ形式とは異なる。データ量は画像の内容にも依存する。</p>",
-          "prompt": "画像表現について、正しい記述を一つ選びなさい。",
-          "ordinal": 2,
-          "printPrompt": "画像表現について、正しい記述を一つ選びなさい。",
-          "day": 1,
-          "intro": "ラスタは画素の集まり、ベクタは線や図形の情報を使う表現である。写真ではラスタ、単純な図形や拡大して使う図ではベクタが適する場面がある。",
-          "packPages": [
-            3
-          ]
-        },
-        {
-          "id": "bits",
-          "title": "ビット数の確認",
-          "type": "quiz",
-          "base": "<p>nビットでは2ⁿ通りを区別できる。必要な種類数を満たす最小のnを求める。</p><table><tr><th>ビット数</th><td>3</td><td>4</td><td>5</td></tr><tr><th>通り数</th><td>8</td><td>16</td><td>32</td></tr></table>",
-          "prompt": "17種類を区別するために必要な最小のビット数を選びなさい。",
-          "options": [
-            "4ビット",
-            "5ビット",
-            "17ビット"
-          ],
-          "correct": 1,
-          "answer": "<p>4ビットでは16通りなので不足する。5ビットなら32通りを区別できる。</p>",
-          "hint": "4ビットは16通り、5ビットは32通りを表せる。",
-          "ordinal": 3,
-          "printPrompt": "17種類を区別するために必要な最小のビット数を選びなさい。",
-          "day": 1,
-          "intro": "nビットでは2ⁿ通りを区別できる。必要な種類数を満たす最小のnを求める。"
-        },
-        {
-          "id": "N07",
-          "title": "時刻とビット数",
-          "type": "past",
-          "source": "2026年 追・再試験 第1問 問1a",
-          "pages": "1",
-          "paperPages": "4",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=2146&f=abm00017593.pdf&n=2026_ok_27_joho1.pdf#page=1",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006099.pdf",
-          "sourceKey": "T26",
-          "base": "<p>nビットでは、0と1の組合せを<strong>2のn乗通り</strong>区別できる。必要な種類数以上になる最小のビット数を選ぶ。数値の最大値ではなく、区別する値が何種類あるかを数える。</p>",
-          "hint": "時と分を別々に表す条件なので、それぞれのビット数の合計が必要になる。",
-          "answer": "<p class=\"answer-key\">第1問：ア＝2（11ビット）</p><p>時は0～23の24種類なので5ビット、分は0～59の60種類なので6ビット。合計は<strong>11ビット</strong>となる。4ビットは16通り、5ビットは32通りである。</p>",
-          "prompt": "時と分を別々に表すために必要な最小のビット数を求めなさい。",
-          "ordinal": 4,
-          "printPrompt": "時と分を別々に表すために必要な最小のビット数を求めなさい。",
-          "day": 1,
-          "intro": "nビットでは、0と1の組合せを2のn乗通り区別できる。必要な種類数以上になる最小のビット数を選ぶ。数値の最大値ではなく、区別する値が何種類あるかを数える。",
-          "packPages": [
-            4
-          ]
-        },
-        {
-          "id": "N08",
-          "title": "2進数・16進数",
-          "type": "past",
-          "source": "2026年 本試験 第1問 問2 前半（エ・オ）",
-          "pages": "3",
-          "paperPages": "6",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=3",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-          "sourceKey": "H26",
-          "base": "<p>2進数の各桁は右から1、2、4、8の重みを持つ。4ビットを一まとまりにすると16進数1桁に対応する。16進数の10～15はA～Fで表す。</p>",
-          "hint": "図2の各行は4ビットに対応する。各行の左端が8の位である。",
-          "answer": "<p class=\"answer-key\">第1問：エ＝E（マーク欄はe）、オ＝4</p><p>前半の空欄は<strong>E・4</strong>。Eは10進数の14で、2進数では1110。4は0100である。先頭の0も含め、各行を4ビットで揃えてから変換する。</p>",
-          "prompt": "第1問問2の前半を読み、エ・オに当てはまる数字または文字を答えなさい。",
-          "ordinal": 5,
-          "printPrompt": "第1問問2の前半を読み、エ・オに当てはまる数字または文字を答えなさい。",
-          "day": 1,
-          "intro": "2進数の各桁は右から1、2、4、8の重みを持つ。4ビットを一まとまりにすると16進数1桁に対応する。16進数の10～15はA～Fで表す。",
-          "packPages": [
-            5
-          ]
-        }
-      ],
-      "packet": [
-        [
-          "H26",
-          1
-        ],
-        [
-          "T25",
-          2
-        ],
-        [
-          "T26",
-          1
-        ],
-        [
-          "H26",
-          3
-        ]
-      ],
-      "worksheetPages": 1,
-      "routes": {
-        "N01": "lesson1.html",
-        "N04": "lesson1.html",
-        "bits": "lesson1.html",
-        "N07": "lesson1.html",
-        "N08": "lesson1.html",
-        "N05": "lesson2.html",
-        "N06": "lesson2.html",
-        "N11": "lesson2.html",
-        "missing": "lesson2.html",
-        "notation": "lesson3.html",
-        "assign": "lesson3.html",
-        "chain": "lesson3.html",
-        "branch": "lesson3.html",
-        "sum": "lesson4.html",
-        "array": "lesson4.html",
-        "index": "lesson4.html",
-        "array-total": "lesson4.html",
-        "review": "lesson5.html",
-        "P01": "lesson5.html",
-        "group": "lesson5.html",
-        "P02": "lesson5.html",
-        "N02": "practice.html",
-        "N03": "practice.html",
-        "N09": "practice.html",
-        "N10": "practice.html",
-        "N12": "practice.html",
-        "N14": "practice.html",
-        "N15": "practice.html",
-        "P03": "practice.html",
-        "P05": "practice.html",
-        "P06": "practice.html",
-        "P07": "practice.html",
-        "P08": "practice.html",
-        "max": "practice.html",
-        "P04": "practice.html",
-        "branch-extra": "practice.html",
-        "multiple-extra": "practice.html",
-        "even-extra": "practice.html"
-      }
-    },
-    {
-      "number": 2,
-      "title": "情報の管理とデータの活用",
-      "category": "非プログラミング",
-      "goal": "認証やデータの扱いを、条件を根拠に判断できる。",
-      "timing": [
-        [
-          "導入",
-          5
-        ],
-        [
-          "認証 N05",
-          25
-        ],
-        [
-          "表の管理 N06",
-          25
-        ],
-        [
-          "休憩",
-          5
-        ],
-        [
-          "欠測・グラフ N11",
-          25
-        ],
-        [
-          "振り返り",
-          5
-        ]
-      ],
-      "units": [
-        {
-          "id": "N05",
-          "title": "認証と安全な入力",
-          "type": "past",
-          "source": "2025年 追・再試験 第2問A 問2・問3a,b",
-          "pages": "9–12",
-          "paperPages": "12・14・15",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=9",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-          "sourceKey": "T25",
-          "base": "<p>認証には、知っている情報を使う方法、所有する物を使う方法、身体の特徴を使う方法がある。パスワードと、本人のスマートフォンに届く認証コードでは、確認する要素が異なる。</p>",
-          "hint": "パスワードは知っている情報、スマートフォンに届くコードは所有物に対応する。",
-          "answer": "<p>問2の適切な行動は、入力画面を他人に見られないよう注意することである。問3aでは、パスワードは知識認証、スマートフォンに届くコードの確認は所有物認証に当たる。問3bの利点は、パスワードだけが漏れても不正ログインの危険を減らせることである。</p><p class=\"answer-key\">第2問A：ウ＝2、エ＝0、オ＝3</p>",
-          "prompt": "第2問Aの問2・問3を解きなさい。認証方法を選んだ理由も説明しなさい。",
-          "ordinal": 1,
-          "printPrompt": "第2問Aの問2・問3を解きなさい。",
-          "day": 2,
-          "intro": "認証には、知っている情報を使う方法、所有する物を使う方法、身体の特徴を使う方法がある。パスワードと、本人のスマートフォンに届く認証コードでは、確認する要素が異なる。",
-          "packPages": [
-            2,
-            3,
-            4
-          ]
-        },
-        {
-          "id": "N06",
-          "title": "施設予約の表",
-          "type": "past",
-          "source": "2025年 追・再試験 第1問 問3",
-          "pages": "5–6",
-          "paperPages": "8–9",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=5",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-          "sourceKey": "T25",
-          "base": "<p>表から情報を探すときは、行・列が何を表すかを確認する。予約1件を1行で表す形式では、日付と施設名など、必要な条件を組み合わせて対象の行を特定する。</p>",
-          "hint": "表1では日付と施設の交点に予約がある。表2では予約1件が1行に対応する。",
-          "answer": "<p class=\"answer-key\">第1問：オ＝0、カ＝3、キ＝1、ク＝4</p><p>前の形式では、対象の日付の行と、武道場の列が交わるマスを調べる。後の形式では、日付と施設名の両条件で予約行を探し、その行を削除する。施設名だけで検索すると、他の日の予約も該当し得る。</p>",
-          "prompt": "二つの表の形式を確認し、オ～クに当てはまるものを選びなさい。",
-          "ordinal": 2,
-          "printPrompt": "二つの表の形式を確認し、オ～クに当てはまるものを選びなさい。",
-          "day": 2,
-          "intro": "表から情報を探すときは、行・列が何を表すかを確認する。予約1件を1行で表す形式では、日付と施設名など、必要な条件を組み合わせて対象の行を特定する。",
-          "packPages": [
-            5,
-            6
-          ]
-        },
-        {
-          "id": "N11",
-          "title": "公開データ・欠測・グラフ",
-          "type": "past",
-          "source": "2026年 本試験 第4問 問1a,b",
-          "pages": "27–28",
-          "paperPages": "30–31",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=27",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-          "sourceKey": "H26",
-          "base": "<p>分析前に、各列の単位と値の意味を確認する。記録がない値と、測定結果としての0は区別する。変化を調べるグラフでは、何を横軸・縦軸に置くかを、調べたい内容から決める。</p>",
-          "hint": "この問題の0は欠損値を表す。「4月1日より早い」には4月1日は含まれない。",
-          "answer": "<p class=\"answer-key\">第4問：ア＝1、イ＝3、ウ＝2</p><p>問1aは、誰でも入手できるという説明が正しく、加工のたびに利用申請が必須という説明は誤り。利用条件は確認する。問1bの0は、この問題の説明では欠損値を表す。横軸を年、縦軸を各年の3月末までに開花した観測点数とする。</p>",
-          "prompt": "第4問問1a・bを解きなさい。0の意味とグラフの軸に注意しなさい。",
-          "ordinal": 3,
-          "printPrompt": "第4問問1a・bを解きなさい。",
-          "day": 2,
-          "intro": "オープンデータは、公開され、利用条件の下で再利用できるデータである。分析前に各列の単位や値の意味を確認する。欠測を示す0と測定結果の0を区別し、調べたい内容に応じてグラフの軸を決める。",
-          "packPages": [
-            7,
-            8
-          ]
-        },
-        {
-          "id": "missing",
-          "title": "欠測と0の区別",
-          "type": "quiz",
-          "base": "<p>値が記録されていない状態と、測定した結果が0である状態は異なる。0の意味はデータの説明や記録方法で確認する。</p>",
-          "prompt": "表に0が記録されているとき、適切な扱いを選びなさい。",
-          "options": [
-            "常に欠測として除く",
-            "0の意味を確認してから扱いを決める",
-            "欠測も必ず0として平均に含める"
-          ],
-          "correct": 1,
-          "answer": "<p>0が測定結果か欠測の記号かで扱いが異なる。問題文の定義を確認する。</p>",
-          "hint": "測定結果が0の場合と、記録がないことを表す0では、分析上の扱いが異なる。",
-          "ordinal": 4,
-          "printPrompt": "表に0が記録されているとき、適切な扱いを選びなさい。",
-          "day": 2,
-          "intro": "値が記録されていない状態と、測定した結果が0である状態は異なる。0の意味はデータの説明や記録方法で確認する。"
-        }
-      ],
-      "packet": [
-        [
-          "T25",
-          9
-        ],
-        [
-          "T25",
-          11
-        ],
-        [
-          "T25",
-          12
-        ],
-        [
-          "T25",
-          5
-        ],
-        [
-          "T25",
-          6
-        ],
-        [
-          "H26",
-          27
-        ],
-        [
-          "H26",
-          28
-        ]
-      ],
-      "worksheetPages": 1,
-      "routes": {
-        "N01": "lesson1.html",
-        "N04": "lesson1.html",
-        "bits": "lesson1.html",
-        "N07": "lesson1.html",
-        "N08": "lesson1.html",
-        "N05": "lesson2.html",
-        "N06": "lesson2.html",
-        "N11": "lesson2.html",
-        "missing": "lesson2.html",
-        "notation": "lesson3.html",
-        "assign": "lesson3.html",
-        "chain": "lesson3.html",
-        "branch": "lesson3.html",
-        "sum": "lesson4.html",
-        "array": "lesson4.html",
-        "index": "lesson4.html",
-        "array-total": "lesson4.html",
-        "review": "lesson5.html",
-        "P01": "lesson5.html",
-        "group": "lesson5.html",
-        "P02": "lesson5.html",
-        "N02": "practice.html",
-        "N03": "practice.html",
-        "N09": "practice.html",
-        "N10": "practice.html",
-        "N12": "practice.html",
-        "N14": "practice.html",
-        "N15": "practice.html",
-        "P03": "practice.html",
-        "P05": "practice.html",
-        "P06": "practice.html",
-        "P07": "practice.html",
-        "P08": "practice.html",
-        "max": "practice.html",
-        "P04": "practice.html",
-        "branch-extra": "practice.html",
-        "multiple-extra": "practice.html",
-        "even-extra": "practice.html"
-      }
-    },
-    {
       "number": 3,
-      "title": "プログラム表記・代入・分岐",
+      "title": "DNCL・代入・条件分岐",
       "category": "プログラミング",
-      "goal": "短いコードを読み、変数や条件を変更して実行できる。",
-      "timing": [
-        [
-          "表記の説明",
-          10
-        ],
-        [
-          "変数と代入",
-          20
-        ],
-        [
-          "上書きと実行順序",
-          25
-        ],
-        [
-          "休憩",
-          5
-        ],
-        [
-          "条件分岐と境界値",
-          25
-        ],
-        [
-          "振り返り",
-          5
-        ]
-      ],
       "units": [
         {
           "id": "notation",
@@ -447,779 +22,240 @@
           "ordinal": 1,
           "printPrompt": "プログラムの基本的な実行順序について、正しい説明を選びなさい。",
           "day": 3,
-          "intro": "DNCLは、処理の手順を表すための学習用の表記である。処理は基本的に上から順に実行される。字下げは、条件分岐や繰り返しに含まれる範囲を示す。"
+          "intro": "DNCLは、処理の手順を表すための学習用の表記である。処理は基本的に上から順に実行される。字下げは、条件分岐や繰り返しに含まれる範囲を示す。",
+          "sourceNote": "DNCL導入・自作"
         },
         {
           "id": "assign",
-          "title": "変数と代入",
+          "title": "代入と表示",
           "type": "lab",
-          "base": "<p>変数は値を記憶するための名前。代入では、右辺を現在の値で計算し、その結果を左辺に保存する。</p><pre>x = 3\nx = x + 2\n表示する(x)</pre><p>2行目は数学の等式ではなく、xを更新する操作である。</p>",
-          "task": "assign",
-          "prompt": "xの初期値が3のとき、最後に表示される値を答えなさい。その後、コードの数値や計算式を変更し、実行結果を確認しなさい。",
-          "answer": "<p>xは3から5に変わる。初めの値を変えても、右辺の計算に更新前のxを使う点は同じ。</p>",
-          "hint": "右辺のxは、その行を実行する直前の値である。",
+          "program": "summer-0-0",
+          "intro": "変数には値を保存する。代入では右辺を先に計算し、その結果を左辺へ保存する。",
+          "prompt": "x・y・goukeiの値と出力を予想しなさい。その後、x=20へ変更し、出力を確認しなさい。",
+          "answer": "<p>x=5、y=100、goukei=105。x=20なら出力120。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第1回 問題1",
           "ordinal": 2,
-          "printPrompt": "xの初期値が3のとき、最後に表示される値を答えなさい。",
-          "program": "assign",
           "day": 3,
-          "intro": "変数は値につける名前である。x = x + 2は、現在のxに2を足した結果を、xへ代入する処理である。"
+          "printPrompt": "x・y・goukeiの値と出力を予想しなさい。その後、x=20へ変更し、出力を確認しなさい。"
         },
         {
           "id": "chain",
           "title": "変数の上書き",
           "type": "lab",
           "program": "summer-0-1",
-          "base": "<p>同じ変数に再び代入すると、その値は新しい計算結果に変わる。右辺の計算には、その行を実行する直前の値を使う。</p>",
-          "prompt": "各行を実行した直後のxの値を順に答えなさい。その後、加算と乗算の順序を変更し、最後の出力の違いを説明しなさい。",
-          "hint": "初期値は3。その後に5を足し、2を掛け、4を引く。",
-          "answer": "<p>xは3 → 8 → 16 → 12と変わり、12を表示する。乗算を加算より先に実行する場合は3 → 6 → 11 → 7となる。</p>",
+          "intro": "同じ変数へ再び代入すると値が上書きされる。右辺では、その行の実行直前の値を使う。",
+          "prompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。",
+          "answer": "<p>3→8→16→12、出力12。変更後は8×8−4=60。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第1回 問題2",
           "ordinal": 3,
           "day": 3,
-          "printPrompt": "各行を実行した直後のxの値を順に答えなさい。",
-          "intro": "同じ変数に再び代入すると、その値は新しい計算結果に変わる。右辺の計算には、その行を実行する直前の値を使う。"
+          "printPrompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。"
         },
         {
           "id": "branch",
           "title": "条件分岐",
           "type": "lab",
-          "base": "<p>条件に応じて、実行する処理を選ぶ。<code>&gt;=</code>は「以上」、<code>==</code>は「等しいかの比較」。代入の<code>=</code>と区別する。</p><p>今回の例は60点以上を合格とする。条件に合わない側の処理は実行しない。</p>",
-          "task": "branch",
-          "prompt": "59点・60点・61点の場合の出力をそれぞれ答えなさい。その後、scoreや条件式を変更して実行しなさい。",
-          "answer": "<p>59点は不合格、60点と61点は合格。「以上」は境界の60点を含む。</p>",
-          "hint": "「60以上」には60が含まれる。",
+          "program": "summer-0-3",
+          "intro": ">=は以上を表し、境界の値を含む。条件が真の枝だけを実行する。",
+          "prompt": "68点・55点・60点の出力を予想しなさい。その後、61点から合格とする条件へ変更しなさい。",
+          "answer": "<p>順に合格・不合格・合格。tokuten > 60、またはtokuten >= 61。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第1回 問題4",
           "ordinal": 4,
-          "printPrompt": "59点・60点・61点の場合の出力をそれぞれ答えなさい。",
-          "program": "branch",
           "day": 3,
-          "intro": "条件分岐では、条件に合う処理だけを実行する。>= は「以上」を表し、境界の値を含む。"
+          "printPrompt": "68点・55点・60点の出力を予想しなさい。その後、61点から合格とする条件へ変更しなさい。"
         }
       ],
-      "packet": [],
-      "worksheetPages": 1,
       "routes": {
-        "N01": "lesson1.html",
-        "N04": "lesson1.html",
-        "bits": "lesson1.html",
-        "N07": "lesson1.html",
-        "N08": "lesson1.html",
-        "N05": "lesson2.html",
-        "N06": "lesson2.html",
-        "N11": "lesson2.html",
-        "missing": "lesson2.html",
         "notation": "lesson3.html",
         "assign": "lesson3.html",
         "chain": "lesson3.html",
         "branch": "lesson3.html",
         "sum": "lesson4.html",
+        "array-read": "lesson4.html",
+        "array-update": "lesson4.html",
         "array": "lesson4.html",
-        "index": "lesson4.html",
         "array-total": "lesson4.html",
-        "review": "lesson5.html",
+        "parallel": "lesson5.html",
         "P01": "lesson5.html",
         "group": "lesson5.html",
-        "P02": "lesson5.html",
-        "N02": "practice.html",
-        "N03": "practice.html",
-        "N09": "practice.html",
-        "N10": "practice.html",
-        "N12": "practice.html",
-        "N14": "practice.html",
-        "N15": "practice.html",
-        "P03": "practice.html",
-        "P05": "practice.html",
-        "P06": "practice.html",
-        "P07": "practice.html",
-        "P08": "practice.html",
-        "max": "practice.html",
-        "P04": "practice.html",
-        "branch-extra": "practice.html",
-        "multiple-extra": "practice.html",
-        "even-extra": "practice.html"
-      }
+        "P02": "lesson5.html"
+      },
+      "packet": []
     },
     {
       "number": 4,
       "title": "繰り返し・配列",
       "category": "プログラミング",
-      "goal": "繰り返しの途中の値と、添字・要素の関係を説明できる。",
-      "timing": [
-        [
-          "前回の復習",
-          5
-        ],
-        [
-          "繰り返しと合計",
-          25
-        ],
-        [
-          "配列と添字・確認問題",
-          25
-        ],
-        [
-          "休憩",
-          5
-        ],
-        [
-          "配列の合計",
-          25
-        ],
-        [
-          "振り返り",
-          5
-        ]
-      ],
       "units": [
         {
           "id": "sum",
           "title": "繰り返しと合計",
           "type": "lab",
-          "base": "<p>合計を0で初期化し、iを1から終点まで変えながら加算する。終点も含む。</p><pre>total = 0\ni を 1 から 3 まで 1 ずつ増やしながら繰り返す:\n    total = total + i\n表示する(total)</pre>",
-          "task": "sum",
-          "prompt": "iが1・2・3のとき、加算直後のtotalの値をそれぞれ答えなさい。その後、繰り返しの終点を変更して実行しなさい。",
-          "answer": "<p>加算直後のtotalは1、3、6。合計の初期化は繰り返しの前に一度行い、加算は各回で行う。</p>",
-          "hint": "今回の加算前のtotalには、前回までの合計が入っている。",
+          "program": "summer-0-5",
+          "intro": "iを1から5まで変え、字下げされた行を各回で実行する。goukeiの初期化は繰り返し前に一度だけ行う。",
+          "prompt": "加算直後のgoukeiと最後の出力を予想しなさい。その後、終点を10に変えて実行しなさい。",
+          "answer": "<p>1、3、6、10、15。出力15。終点10なら55。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第1回 問題6",
           "ordinal": 1,
-          "printPrompt": "iが1・2・3のとき、加算直後のtotalの値をそれぞれ答えなさい。",
-          "program": "sum",
           "day": 4,
-          "intro": "繰り返しでは、同じ範囲の処理を何度も実行する。合計の変数は繰り返しの前で0にする。"
+          "printPrompt": "加算直後のgoukeiと最後の出力を予想しなさい。その後、終点を10に変えて実行しなさい。"
+        },
+        {
+          "id": "array-read",
+          "title": "添字と要素",
+          "type": "lab",
+          "program": "summer-1-0",
+          "intro": "配列は複数の値を番号で区別して扱う。この例は添字0から始まる。",
+          "prompt": "Data[2]の値を予想しなさい。その後、参照する添字を0に変更し、結果を確認しなさい。",
+          "answer": "<p>Data[2]=20、Data[0]=12。添字2は先頭から3番目。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第2回 問題1",
+          "ordinal": 2,
+          "day": 4,
+          "printPrompt": "Data[2]の値を予想しなさい。その後、参照する添字を0に変更し、結果を確認しなさい。"
+        },
+        {
+          "id": "array-update",
+          "title": "配列要素の更新",
+          "type": "lab",
+          "program": "summer-1-1",
+          "intro": "Data[1]は先頭から2番目の要素を表す。指定した要素だけを上書きする。",
+          "prompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。",
+          "answer": "<p>[4,12,2]。5を加える場合は[4,14,2]。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第2回 問題2",
+          "ordinal": 3,
+          "day": 4,
+          "printPrompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。"
         },
         {
           "id": "array",
-          "title": "配列と添字",
+          "title": "全要素の表示",
           "type": "lab",
-          "base": "<p>配列は複数の値を番号で区別して扱う。配列名は値の集まり、添字はその中の位置を表す。</p><pre>Values = [6, 3, 8, 4]\nValues[0] は 6\nValues[2] は 8</pre><p class=\"notice\">この導入例は0始まり。次の過去問は1始まり。</p>",
-          "task": "array",
-          "prompt": "表示される添字と値の組を、順に答えなさい。その後、配列の要素を変更して実行しなさい。",
-          "answer": "<p>出力は(0, 6)、(1, 3)、(2, 8)、(3, 4)。添字2は先頭から3番目を指す。</p>",
-          "hint": "この例では添字0が先頭の要素を指す。",
-          "ordinal": 2,
-          "printPrompt": "表示される添字と値の組を、順に答えなさい。",
-          "program": "array",
+          "program": "summer-1-2",
+          "intro": "要素数(Data)は配列の個数を返す。0始まりでは、最後の添字は個数から1を引く。",
+          "prompt": "添字と表示される値の組を順に予想しなさい。その後、要素を一つ追加し、繰り返し回数を確認しなさい。",
+          "answer": "<p>(0,6)、(1,3)、(2,8)、(3,4)。4回。要素を一つ増やすと5回。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第2回 問題3",
+          "ordinal": 4,
           "day": 4,
-          "intro": "配列は複数の値を番号で区別して扱う。添字0から始まる場合、Values[0]が先頭の要素である。"
-        },
-        {
-          "id": "index",
-          "title": "添字の確認",
-          "type": "quiz",
-          "base": "<p>添字は配列内の位置を表す。先頭の番号が0の問題も1の問題もあるため、各問題の定義に従う。</p>",
-          "prompt": "配列の先頭の番号について、正しい説明を選びなさい。",
-          "options": [
-            "すべての問題で0から始まる",
-            "すべての問題で1から始まる",
-            "各問題の説明で開始番号を確認する"
-          ],
-          "correct": 2,
-          "answer": "<p>各問題の説明に従う。この回の導入例は0始まり。次回のごみ拾いの過去問は1始まりである。</p>",
-          "hint": "開始番号は、言語名だけで一律に決まるものではない。",
-          "ordinal": 3,
-          "day": 4,
-          "printPrompt": "配列の先頭の番号について、正しい説明を選びなさい。",
-          "intro": "添字は配列内の位置を表す。先頭の番号が0の問題も1の問題もあるため、各問題の定義に従う。"
+          "printPrompt": "添字と表示される値の組を順に予想しなさい。その後、要素を一つ追加し、繰り返し回数を確認しなさい。"
         },
         {
           "id": "array-total",
           "title": "配列の合計",
           "type": "lab",
           "program": "array-total",
-          "base": "<p>添字iを順に変えると、配列の全要素を一つずつ扱える。合計の変数は繰り返しの前で0にし、各回でData[i]を加える。要素数(Data)は配列の要素の個数を返す。</p>",
-          "prompt": "各回の加算直後のgoukeiの値と、最後の出力を答えなさい。その後、配列の要素数や値を変えて実行しなさい。",
-          "hint": "iの値そのものではなく、Data[i]に入っている値を加える。",
-          "answer": "<p>配列[4, 7, 3, 6]の合計は20。加算直後のgoukeiは4、11、14、20となる。</p>",
-          "ordinal": 4,
+          "intro": "添字iで各要素を順に取り出して合計する。合計は繰り返し前に0へ初期化する。",
+          "prompt": "加算直後のgoukeiを順に予想しなさい。その後、配列へ5を追加して合計を求めなさい。",
+          "answer": "<p>4、11、14、20。5を追加すると25。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第2回 問題4から条件分岐を外し、配列の値も変更した改題",
+          "ordinal": 5,
           "day": 4,
-          "printPrompt": "各回の加算直後のgoukeiの値と、最後の出力を答えなさい。",
-          "intro": "添字iを順に変えると、配列の全要素を一つずつ扱える。合計の変数は繰り返しの前で0にし、各回でData[i]を加える。要素数(Data)は配列の要素の個数を返す。"
+          "printPrompt": "加算直後のgoukeiを順に予想しなさい。その後、配列へ5を追加して合計を求めなさい。"
         }
       ],
-      "packet": [],
-      "worksheetPages": 1,
       "routes": {
-        "N01": "lesson1.html",
-        "N04": "lesson1.html",
-        "bits": "lesson1.html",
-        "N07": "lesson1.html",
-        "N08": "lesson1.html",
-        "N05": "lesson2.html",
-        "N06": "lesson2.html",
-        "N11": "lesson2.html",
-        "missing": "lesson2.html",
         "notation": "lesson3.html",
         "assign": "lesson3.html",
         "chain": "lesson3.html",
         "branch": "lesson3.html",
         "sum": "lesson4.html",
+        "array-read": "lesson4.html",
+        "array-update": "lesson4.html",
         "array": "lesson4.html",
-        "index": "lesson4.html",
         "array-total": "lesson4.html",
-        "review": "lesson5.html",
+        "parallel": "lesson5.html",
         "P01": "lesson5.html",
         "group": "lesson5.html",
-        "P02": "lesson5.html",
-        "N02": "practice.html",
-        "N03": "practice.html",
-        "N09": "practice.html",
-        "N10": "practice.html",
-        "N12": "practice.html",
-        "N14": "practice.html",
-        "N15": "practice.html",
-        "P03": "practice.html",
-        "P05": "practice.html",
-        "P06": "practice.html",
-        "P07": "practice.html",
-        "P08": "practice.html",
-        "max": "practice.html",
-        "P04": "practice.html",
-        "branch-extra": "practice.html",
-        "multiple-extra": "practice.html",
-        "even-extra": "practice.html"
-      }
+        "P02": "lesson5.html"
+      },
+      "packet": []
     },
     {
       "number": 5,
-      "title": "配列への入力・種類別集計",
+      "title": "複数の配列・入力・集計",
       "category": "プログラミング",
-      "goal": "配列への入力、容器の補正、種類別の集計をつなげて読める。",
-      "timing": [
-        [
-          "配列の復習",
-          5
-        ],
-        [
-          "ごみ拾いの入力 P01",
-          20
-        ],
-        [
-          "種類別集計の導入",
-          20
-        ],
-        [
-          "休憩",
-          5
-        ],
-        [
-          "容器の補正と集計 P02",
-          30
-        ],
-        [
-          "振り返り",
-          10
-        ]
-      ],
       "units": [
         {
-          "id": "review",
-          "title": "入力処理の復習",
-          "type": "quiz",
-          "base": "<p>配列は、複数の値を番号で区別して扱う。<code>Data[n]</code>は、番号nで指定した要素を表す。この過去問では添字が<strong>1から始まり、生徒の出席番号に対応</strong>する。</p>",
-          "prompt": "配列名と添字について、正しい説明を選びなさい。",
-          "options": [
-            "配列名が生徒、添字が項目を表す",
-            "配列名が項目、添字が生徒を表す",
-            "配列名と添字は同じ役割を持つ"
-          ],
-          "correct": 1,
-          "answer": "<p>ごみ拾いの問題では、配列名が種類・重量などの項目を表し、添字が生徒の出席番号を表す。</p>",
-          "hint": "配列名は項目、添字は生徒に対応する。",
+          "id": "parallel",
+          "title": "同じ添字の情報",
+          "type": "lab",
+          "program": "summer-1-4",
+          "intro": "複数の配列で同じ添字を使うと、同じ人に対応する項目を取り出せる。この例は0始まり。",
+          "prompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。",
+          "answer": "<p>添字2はC・種類1・重さ5。添字1はB・種類2・重さ7。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏・プログラミング第2回 問題5",
           "ordinal": 1,
-          "printPrompt": "配列名と添字について、正しい説明を選びなさい。",
           "day": 5,
-          "intro": "配列は、複数の値を番号で区別して扱う。Data[n]は、番号nで指定した要素を表す。この過去問では添字が1から始まり、生徒の出席番号に対応する。"
+          "printPrompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。"
         },
         {
           "id": "P01",
-          "title": "ごみ拾いの記録入力",
-          "type": "past",
-          "source": "2025年 追・再試験 第3問 問1",
-          "pages": "19–20",
-          "paperPages": "22–23",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=19",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-          "sourceKey": "T25",
-          "base": "<p>配列は、複数の値を番号で区別して扱う。<code>Data[n]</code>は、番号nで指定した要素を表す。この過去問では添字が<strong>1から始まり、生徒の出席番号に対応</strong>する。</p>",
-          "hint": "配列名は保存する項目、添字nは生徒の出席番号に対応する。",
-          "answer": "<p class=\"answer-key\">第3問：ア＝5、イ＝8</p><p>ごみの種類は<strong>Shurui[n]</strong>、計量結果は<strong>Keiryou[n]</strong>に保存する。nを1や2に置き換えると、入力した出席番号に応じた位置にならない。配列名が保存する項目、添字が生徒を表すことを区別する。</p>",
-          "prompt": "入力先の配列と添字を選び、ア・イを埋めなさい。その後、ラボの「入力データ」で出席番号と記録を変更し、保存先を確認しなさい。",
-          "ordinal": 2,
-          "printPrompt": "入力先の配列と添字を選び、ア・イを埋めなさい。",
+          "title": "配列への入力",
+          "type": "lab",
           "program": "P01",
+          "intro": "ここから添字1始まり。Iremonoは入れ物、Shuruiはごみの種類、Keiryouは計量値を保存する。配列(40,0)は0を40個用意する。",
+          "prompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。",
+          "answer": "<p>Iremono[2]=1、Shurui[2]=2、Keiryou[2]=717。出席番号を3に変えると、それぞれ添字3へ保存する。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
+          "ordinal": 2,
           "day": 5,
-          "intro": "配列名は保存する項目、添字は生徒の出席番号を表す。この過去問は添字1始まりである。",
-          "packPages": [
-            2,
-            3
-          ]
+          "printPrompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。"
         },
         {
           "id": "group",
           "title": "種類別の合計",
           "type": "lab",
-          "base": "<p>種類ごとの合計を0で初期化し、1件ずつ調べて対応する合計へ加える。</p><table><tr><th>種類</th><td>1</td><td>2</td><td>1</td><td>2</td></tr><tr><th>重さ</th><td>12</td><td>8</td><td>15</td><td>9</td></tr></table><p>この自作例には容器の補正を含まない。</p>",
-          "task": "group",
-          "prompt": "種類1・種類2の合計を手計算し、a・bの値を答えなさい。その後、コードの重さや条件式を変更して実行しなさい。",
-          "answer": "<p>種類1は12＋15＝27、種類2は8＋9＝17。分岐で選んだ側の合計だけを更新する。</p>",
-          "hint": "種類1の行はa、種類2の行はbへ加算する。",
-          "ordinal": 3,
-          "printPrompt": "種類1・種類2の合計を手計算し、a・bの値を答えなさい。",
           "program": "group",
+          "intro": "種類1と種類2の合計を別々に用意し、対応する方へ重さを加える。添字は1始まり。",
+          "prompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。",
+          "answer": "<p>初期値は27、17。最初を種類2へ変えると15、29。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "ごみ拾いの集計処理へ進むための自作導入",
+          "ordinal": 3,
           "day": 5,
-          "intro": "種類ごとに合計を0で初期化し、1件ずつ調べて対応する合計へ加える。"
+          "printPrompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。"
         },
         {
           "id": "P02",
-          "title": "種類別の重量集計",
-          "type": "past",
-          "source": "2025年 追・再試験 第3問 問2",
-          "pages": "21–22",
-          "paperPages": "24–25",
-          "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=21",
-          "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-          "sourceKey": "T25",
-          "base": "<p>合計の変数は繰り返しの前に0にする。各生徒について、先に容器の重さを補正し、その後、ごみの種類に対応する合計へ加える。条件分岐が二つあっても、それぞれの判断対象は異なる。</p>",
-          "hint": "第1の分岐は容器、第2の分岐はごみの種類についての判定である。ラボは5人に縮小した学習用例である。",
-          "answer": "<p class=\"answer-key\">第3問：ウ＝4、エ＝0、オ＝3、カ＝5、キ＝6</p><p>繰り返しの終点は<strong>ninzu</strong>。容器の条件は<strong>Iremono[i] == 1</strong>、ごみの種類の条件は<strong>Shurui[i] == 1</strong>である。可燃の合計はkanen自身、不燃の合計はfunen自身にgomiを加えて更新する。350gを引く処理はバケツの場合だけである。</p>",
-          "prompt": "ウ～キに当てはまるものを選びなさい。その後、ラボで容器の補正と種類別の集計を確認しなさい。",
-          "ordinal": 4,
-          "printPrompt": "ウ～キに当てはまるものを選びなさい。",
+          "title": "容器の補正と集計",
+          "type": "lab",
           "program": "P02",
+          "intro": "入れ物1は350gのバケツ、2は袋。袋の重さは考えない。種類1は可燃、2は不燃である。原題は40人だが、このラボは先頭5人の学習用データを使う。",
+          "prompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。",
+          "answer": "<p>各人112、874、367、856、303g。可燃1271g、不燃1241g。バケツ300gなら可燃1321g、不燃1341g。</p>",
+          "hint": "各行を実行する直前と直後の値を記録する。",
+          "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
+          "ordinal": 4,
           "day": 5,
-          "intro": "容器の重さを先に引き、その後、ごみの種類に応じて合計を更新する。原題は40人分である。ラボでは、値を確認できる先頭5人を用いて同じ処理を試す。",
-          "packPages": [
-            4,
-            5
-          ]
+          "printPrompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。"
         }
       ],
-      "packet": [
-        [
-          "T25",
-          19
-        ],
-        [
-          "T25",
-          20
-        ],
-        [
-          "T25",
-          21
-        ],
-        [
-          "T25",
-          22
-        ]
-      ],
-      "worksheetPages": 1,
       "routes": {
-        "N01": "lesson1.html",
-        "N04": "lesson1.html",
-        "bits": "lesson1.html",
-        "N07": "lesson1.html",
-        "N08": "lesson1.html",
-        "N05": "lesson2.html",
-        "N06": "lesson2.html",
-        "N11": "lesson2.html",
-        "missing": "lesson2.html",
         "notation": "lesson3.html",
         "assign": "lesson3.html",
         "chain": "lesson3.html",
         "branch": "lesson3.html",
         "sum": "lesson4.html",
+        "array-read": "lesson4.html",
+        "array-update": "lesson4.html",
         "array": "lesson4.html",
-        "index": "lesson4.html",
         "array-total": "lesson4.html",
-        "review": "lesson5.html",
+        "parallel": "lesson5.html",
         "P01": "lesson5.html",
         "group": "lesson5.html",
-        "P02": "lesson5.html",
-        "N02": "practice.html",
-        "N03": "practice.html",
-        "N09": "practice.html",
-        "N10": "practice.html",
-        "N12": "practice.html",
-        "N14": "practice.html",
-        "N15": "practice.html",
-        "P03": "practice.html",
-        "P05": "practice.html",
-        "P06": "practice.html",
-        "P07": "practice.html",
-        "P08": "practice.html",
-        "max": "practice.html",
-        "P04": "practice.html",
-        "branch-extra": "practice.html",
-        "multiple-extra": "practice.html",
-        "even-extra": "practice.html"
-      }
+        "P02": "lesson5.html"
+      },
+      "packet": []
     }
-  ],
-  "practice": {
-    "number": 0,
-    "title": "自主課題",
-    "category": "復習・追加演習",
-    "units": [
-      {
-        "id": "N02",
-        "title": "デジタル署名",
-        "type": "past",
-        "source": "2025年 本試験 第1問 問1a",
-        "pages": "1",
-        "paperPages": "4",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=1",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>デジタル署名は、作成者の確認や改ざんの検出に用いられる。内容を隠す暗号化とは役割が異なる。</p>",
-        "hint": "署名による確認と、暗号化による秘匿は役割が異なる。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 本試験 第1問 問1aを解き、選んだ理由を記述しなさい。",
-        "ordinal": 1,
-        "printPrompt": "2025年 本試験 第1問 問1aを解き、選んだ理由を記述しなさい。",
-        "day": 2,
-        "intro": "デジタル署名は、作成者の確認や改ざんの検出に用いられる。内容を隠す暗号化とは役割が異なる。",
-        "level": "復習"
-      },
-      {
-        "id": "N03",
-        "title": "IPアドレス",
-        "type": "past",
-        "source": "2025年 本試験 第1問 問1b",
-        "pages": "2",
-        "paperPages": "5",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=2",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>IPアドレスは、ネットワーク上の機器を識別するための情報である。</p>",
-        "hint": "アドレス数の増加と通信速度の向上は別の内容である。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 本試験 第1問 問1bを解き、選んだ理由を記述しなさい。",
-        "ordinal": 2,
-        "printPrompt": "2025年 本試験 第1問 問1bを解き、選んだ理由を記述しなさい。",
-        "day": 1,
-        "intro": "IPアドレスは、ネットワーク上の機器を識別するための情報である。",
-        "level": "復習"
-      },
-      {
-        "id": "N09",
-        "title": "DNS",
-        "type": "past",
-        "source": "2026年 本試験 第1問 問4b",
-        "pages": "7–8",
-        "paperPages": "10–11",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=7",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-        "sourceKey": "H26",
-        "base": "<p>DNSはドメイン名とIPアドレスの対応に関係する仕組みである。</p>",
-        "hint": "問4bに対応する説明は、メールの概念図にもある。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 本試験 第1問 問4bを解き、選んだ理由を記述しなさい。",
-        "ordinal": 3,
-        "printPrompt": "2026年 本試験 第1問 問4bを解き、選んだ理由を記述しなさい。",
-        "day": 1,
-        "intro": "DNSはドメイン名とIPアドレスの対応に関係する仕組みである。",
-        "level": "復習"
-      },
-      {
-        "id": "N10",
-        "title": "レシートとデータ分析",
-        "type": "past",
-        "source": "2025年 本試験 第2問A 問1・問2",
-        "pages": "9–11",
-        "paperPages": "12–14",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=9",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>分析の目的に応じて、表のどの項目が必要かが変わる。</p>",
-        "hint": "数値や属性から分かる内容と、購入理由は区別される。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 本試験 第2問A 問1・問2を解き、選んだ理由を記述しなさい。",
-        "ordinal": 4,
-        "printPrompt": "2025年 本試験 第2問A 問1・問2を解き、選んだ理由を記述しなさい。",
-        "day": 2,
-        "intro": "分析の目的に応じて、表のどの項目が必要かが変わる。",
-        "level": "復習"
-      },
-      {
-        "id": "N12",
-        "title": "ユーザインタフェース",
-        "type": "past",
-        "source": "2025年 本試験 第1問 問4a,b",
-        "pages": "7–8",
-        "paperPages": "10–11",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=7",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>情報デザインでは、示された法則と利用場面に基づく判断が必要である。</p>",
-        "hint": "問題で示された法則と図が判断の根拠になる。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 本試験 第1問 問4a,bを解き、選んだ理由を記述しなさい。",
-        "ordinal": 5,
-        "printPrompt": "2025年 本試験 第1問 問4a,bを解き、選んだ理由を記述しなさい。",
-        "day": 2,
-        "intro": "情報デザインでは、示された法則と利用場面に基づく判断が必要である。",
-        "level": "復習"
-      },
-      {
-        "id": "N14",
-        "title": "パスワードの組合せ",
-        "type": "past",
-        "source": "2025年 追・再試験 第2問A 問1",
-        "pages": "9–10",
-        "paperPages": "12–13",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=772&f=abm00006001.pdf&n=2025_on_43_joho1.pdf#page=9",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=741&f=abm00005248.pdf",
-        "sourceKey": "T25",
-        "base": "<p>使える文字がk種類、文字数がn文字なら、各位置で同じ文字を使える場合のパターン数はkのn乗である。</p>",
-        "hint": "使える文字の総数と文字数が、パターン数を決める。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 追・再試験 第2問A 問1を解き、選んだ理由を記述しなさい。",
-        "ordinal": 6,
-        "printPrompt": "2025年 追・再試験 第2問A 問1を解き、選んだ理由を記述しなさい。",
-        "day": 1,
-        "intro": "使える文字がk種類、文字数がn文字なら、各位置で同じ文字を使える場合のパターン数はkのn乗である。",
-        "level": "復習"
-      },
-      {
-        "id": "N15",
-        "title": "文字列の圧縮",
-        "type": "past",
-        "source": "2026年 追・再試験 第1問 問2",
-        "pages": "3–4",
-        "paperPages": "6–7",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2146&f=abm00017593.pdf&n=2026_ok_27_joho1.pdf#page=3",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006099.pdf",
-        "sourceKey": "T26",
-        "base": "<p>圧縮の規則は、文字列を順に置き換える処理として表せる。</p>",
-        "hint": "置換した文字列を逆に戻すと、結果を検証できる。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 追・再試験 第1問 問2を解き、選んだ理由を記述しなさい。",
-        "ordinal": 7,
-        "printPrompt": "2026年 追・再試験 第1問 問2を解き、選んだ理由を記述しなさい。",
-        "day": 1,
-        "intro": "圧縮の規則は、文字列を順に置き換える処理として表せる。",
-        "level": "復習"
-      },
-      {
-        "id": "P03",
-        "title": "工芸品の担当割当て",
-        "type": "past",
-        "source": "2025年 本試験 第3問 問1",
-        "pages": "19–20",
-        "paperPages": "22–23",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=19",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>部員の空く日付と、同じ日付の場合の優先順位が割当てを決める。</p>",
-        "hint": "空く日付が同じなら、小さい番号の部員が優先される。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2025年 本試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "ordinal": 8,
-        "printPrompt": "2025年 本試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "day": 5,
-        "intro": "部員の空く日付と、同じ日付の場合の優先順位が割当てを決める。",
-        "level": "復習"
-      },
-      {
-        "id": "P05",
-        "title": "到着と待ち時間",
-        "type": "past",
-        "source": "2026年 本試験 第3問 問1",
-        "pages": "21–22",
-        "paperPages": "24–25",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=21",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-        "sourceKey": "H26",
-        "base": "<p>開始時刻は、本人の到着時刻と前の人の終了時刻のうち遅い方である。</p>",
-        "hint": "本人の到着と前の人の終了のうち、遅い方が開始時刻になる。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 本試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "ordinal": 9,
-        "printPrompt": "2026年 本試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "day": 5,
-        "intro": "開始時刻は、本人の到着時刻と前の人の終了時刻のうち遅い方である。",
-        "level": "復習"
-      },
-      {
-        "id": "P06",
-        "title": "待ち時間のプログラム",
-        "type": "past",
-        "source": "2026年 本試験 第3問 問2",
-        "pages": "23–24",
-        "paperPages": "26–27",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2144&f=abm00017564.pdf&n=2026_ol_27_joho1.pdf#page=23",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=797&f=abm00006055.pdf",
-        "sourceKey": "H26",
-        "base": "<p>複数の配列は、同じ添字で同じ人の情報を対応付けられる。</p>",
-        "hint": "直前の人の終了時刻が、次の人の開始時刻に関係する。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 本試験 第3問 問2を解き、選んだ理由を記述しなさい。",
-        "ordinal": 10,
-        "printPrompt": "2026年 本試験 第3問 問2を解き、選んだ理由を記述しなさい。",
-        "day": 5,
-        "intro": "複数の配列は、同じ添字で同じ人の情報を対応付けられる。",
-        "level": "発展"
-      },
-      {
-        "id": "P07",
-        "title": "クイズの採否",
-        "type": "past",
-        "source": "2026年 追・再試験 第3問 問1",
-        "pages": "21–22",
-        "paperPages": "24–25",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2146&f=abm00017593.pdf&n=2026_ok_27_joho1.pdf#page=21",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006099.pdf",
-        "sourceKey": "T26",
-        "base": "<p>条件に基づく採否では、分野ごとの採用数も判断に関係する。</p>",
-        "hint": "分野別の採用数が上限に達すると、その後の採否が変わる。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 追・再試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "ordinal": 11,
-        "printPrompt": "2026年 追・再試験 第3問 問1を解き、選んだ理由を記述しなさい。",
-        "day": 5,
-        "intro": "条件に基づく採否では、分野ごとの採用数も判断に関係する。",
-        "level": "復習"
-      },
-      {
-        "id": "P08",
-        "title": "分野別の採用数",
-        "type": "past",
-        "source": "2026年 追・再試験 第3問 問2",
-        "pages": "23–24",
-        "paperPages": "26–27",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=2146&f=abm00017593.pdf&n=2026_ok_27_joho1.pdf#page=23",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=2138&f=abm00006099.pdf",
-        "sourceKey": "T26",
-        "base": "<p>問題番号と分野番号は異なる情報であり、配列の役割も異なる。</p>",
-        "hint": "問題番号と分野番号は、別の情報を指す。",
-        "answer": "<p>大学入試センターの公式正解で答えを確認しなさい。選んだ理由も説明しなさい。</p>",
-        "prompt": "2026年 追・再試験 第3問 問2を解き、選んだ理由を記述しなさい。",
-        "ordinal": 12,
-        "printPrompt": "2026年 追・再試験 第3問 問2を解き、選んだ理由を記述しなさい。",
-        "day": 5,
-        "intro": "問題番号と分野番号は異なる情報であり、配列の役割も異なる。",
-        "level": "発展"
-      },
-      {
-        "id": "max",
-        "title": "追加：最大値と位置",
-        "type": "lab",
-        "base": "<p>先頭を暫定の最大値とし、残りの要素と比べて位置を更新する。値そのものと、その位置を区別する。</p><p>次の過去問は「最小値」を探すため、比較の向きが逆になる。</p>",
-        "task": "max",
-        "prompt": "最初の配列で最大値の添字を答えなさい。その後、Valuesを[9, 4, 9, 7]に変え、>と>=で最終的なbestの違いを説明しなさい。",
-        "answer": "<p>初期配列の最大値は12、添字は3。「&gt;」で比較するため、最大値が重複すると先に現れた位置が残る。</p>",
-        "hint": "bestには最大値そのものではなく、最大値の添字が入る。",
-        "ordinal": 13,
-        "printPrompt": "最初の配列で最大値の添字を答えなさい。",
-        "program": "max",
-        "day": 5,
-        "intro": "先頭を暫定の最大値とし、残りの要素と比べて位置を更新する。値そのものと、その位置を区別する。次の過去問は「最小値」を探すため、比較の向きが逆になる。",
-        "level": "発展"
-      },
-      {
-        "id": "P04",
-        "title": "最小値と担当者",
-        "type": "past",
-        "source": "2025年 本試験 第3問 問2",
-        "pages": "21–22",
-        "paperPages": "24–25",
-        "url": "https://www.dnc.ac.jp/albums/abm.php?d=771&f=abm00005965.pdf&n=2025_op_43_joho1.pdf#page=21",
-        "keyUrl": "https://www.dnc.ac.jp/albums/abm.php?d=740&f=abm00005172.pdf",
-        "sourceKey": "H25",
-        "base": "<p>最小値を探すときは、暫定の担当者を一人決め、残りの人と比べて更新する。担当者番号と、その人が空く日付は別の値である。</p>",
-        "hint": "比較するのは部員番号ではなく、配列に入っている空く日付である。",
-        "answer": "<p class=\"answer-key\">第3問：カ＝4、キ＝1、ク＝1</p><p>比較は<strong>Akibi[buin] &lt; Akibi[tantou]</strong>。同じ日付なら更新せず、先に調べた小さい部員番号を残す。5人に変更した例では、担当者の更新は1回。これは添字1始まりの問題である。</p>",
-        "prompt": "問1の規則も読み、カ・キ・クを答えなさい。ラボでは比較記号を変更し、同じ日付の場合の担当者の違いを確認しなさい。",
-        "optional": true,
-        "ordinal": 14,
-        "printPrompt": "問1の規則も読み、カ・キ・クを答えなさい。",
-        "program": "P04",
-        "day": 5,
-        "intro": "最小値を探すときは、暫定の担当者を一人決め、残りの人と比べて更新する。担当者番号と、その人が空く日付は別の値である。",
-        "level": "発展"
-      },
-      {
-        "id": "branch-extra",
-        "program": "summer-0-4",
-        "title": "3段階の判定",
-        "type": "lab",
-        "base": "<p>授業で扱った処理を組み合わせて使う追加問題である。</p>",
-        "prompt": "79点・80点・59点・60点の出力をそれぞれ答えなさい。その後、判定の順序を変えた場合を調べなさい。",
-        "hint": "条件に合う場合だけ、合計が更新される。",
-        "answer": "<p>80点以上はA、60点以上80点未満はB、それ以外はC。判定の順序を変える場合は、対応する表示内容も含めて検討する。</p>",
-        "day": 3,
-        "ordinal": 15,
-        "intro": "授業で扱った処理を組み合わせて使う追加問題である。",
-        "printPrompt": "79点・80点・59点・60点の出力をそれぞれ答えなさい。",
-        "level": "復習"
-      },
-      {
-        "id": "multiple-extra",
-        "program": "summer-0-6",
-        "title": "倍数の合計",
-        "type": "lab",
-        "base": "<p>授業で扱った処理を組み合わせて使う追加問題である。</p>",
-        "prompt": "1から20までの5の倍数を列挙し、合計を答えなさい。その後、比較記号を==から!=へ変更して実行しなさい。",
-        "hint": "条件に合う場合だけ、合計が更新される。",
-        "answer": "<p>5、10、15、20の合計は50。条件を逆にすると210−50＝160。</p>",
-        "day": 4,
-        "ordinal": 16,
-        "intro": "授業で扱った処理を組み合わせて使う追加問題である。",
-        "printPrompt": "1から20までの5の倍数を列挙し、合計を答えなさい。",
-        "level": "復習"
-      },
-      {
-        "id": "even-extra",
-        "program": "summer-1-3",
-        "title": "配列の条件付き集計",
-        "type": "lab",
-        "base": "<p>授業で扱った処理を組み合わせて使う追加問題である。</p>",
-        "prompt": "偶数の要素の合計を答えなさい。その後、条件式を変えて奇数の要素を合計しなさい。",
-        "hint": "条件に合う場合だけ、合計が更新される。",
-        "answer": "<p>4＋10＋8＝22。奇数の要素は7＋3＝10。</p>",
-        "day": 4,
-        "ordinal": 17,
-        "intro": "授業で扱った処理を組み合わせて使う追加問題である。",
-        "printPrompt": "偶数の要素の合計を答えなさい。",
-        "level": "復習"
-      }
-    ],
-    "routes": {
-      "N01": "lesson1.html",
-      "N04": "lesson1.html",
-      "bits": "lesson1.html",
-      "N07": "lesson1.html",
-      "N08": "lesson1.html",
-      "N05": "lesson2.html",
-      "N06": "lesson2.html",
-      "N11": "lesson2.html",
-      "missing": "lesson2.html",
-      "notation": "lesson3.html",
-      "assign": "lesson3.html",
-      "chain": "lesson3.html",
-      "branch": "lesson3.html",
-      "sum": "lesson4.html",
-      "array": "lesson4.html",
-      "index": "lesson4.html",
-      "array-total": "lesson4.html",
-      "review": "lesson5.html",
-      "P01": "lesson5.html",
-      "group": "lesson5.html",
-      "P02": "lesson5.html",
-      "N02": "practice.html",
-      "N03": "practice.html",
-      "N09": "practice.html",
-      "N10": "practice.html",
-      "N12": "practice.html",
-      "N14": "practice.html",
-      "N15": "practice.html",
-      "P03": "practice.html",
-      "P05": "practice.html",
-      "P06": "practice.html",
-      "P07": "practice.html",
-      "P08": "practice.html",
-      "max": "practice.html",
-      "P04": "practice.html",
-      "branch-extra": "practice.html",
-      "multiple-extra": "practice.html",
-      "even-extra": "practice.html"
-    }
-  }
+  ]
 }
