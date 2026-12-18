@@ -109,6 +109,6 @@ if path.exists():
 import re
 for page in D.glob('*.html'):
  text=page.read_text()
- text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261218-8\2',text)
- text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261218-8\2',text)
+ text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261218-8b\2',text)
+ text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261218-8b\2',text)
  page.write_text(text)

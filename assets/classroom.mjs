@@ -1,5 +1,5 @@
-import {mountProblemReader} from './problem-reader.mjs?v=20261218-8';
-import {mountEditor,mountCatalogue} from './dncl-editor.mjs?v=20261218-8';import {setupPrint} from './print-handout.mjs?v=20261218-8';
+import {mountProblemReader} from './problem-reader.mjs?v=20261218-8b';
+import {mountEditor,mountCatalogue} from './dncl-editor.mjs?v=20261218-8b';import {setupPrint} from './print-handout.mjs?v=20261218-8b';
 const data=JSON.parse(document.getElementById('lesson-data').textContent),$=s=>document.querySelector(s),content=$('#unit-content'),memory=new Map();const allUnits=data.units;let unit=0,editor=null,catalogue=null,ended=false;const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function readMemo(id){try{return localStorage.getItem('winter-answer-v7:'+id)||'';}catch{return '';}}
 function storeMemo(id,value){try{localStorage.setItem('winter-answer-v7:'+id,value);return true;}catch{return false;}}
