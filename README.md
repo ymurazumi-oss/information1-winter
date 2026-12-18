@@ -35,3 +35,7 @@
 `node tests/runtime.test.mjs`、`python tests/curriculum.py`。ブラウザ検証は `tests/classroom.cjs`（Playwright）。公式PDFのローカルQA用ファイルを `/tmp/winter-v6-sources/` に置く。`tests/packet-pages.py` はPyMuPDF・Pillowで端末内で作成した配布セットと元PDFを比較する。QA用の公式PDF・作成済み問題冊子はリポジトリへ含めない。
 
 検証範囲と残る制約は `VALIDATION.md` を参照。
+
+## 画面で問題を読む
+
+各単元の「PDFを読み込む」で、その回の配布セット、または出典の公式PDFを選ぶ。配布セットは単元に対応するページを自動表示する。同じ回の中では読み込んだPDFを保持する。読み込み後は準備用の操作欄を折りたたみ、「PDFを変更」で再表示する。ページの再読み込み・別の回への移動後はファイルを選び直す。公式PDFを選んだ場合も必要な原本ページを表示する。PDFは端末内だけで処理し、サーバーへ送らない。文字読み上げには公式PDFを直接利用する。

@@ -63,7 +63,7 @@ topics=['記憶装置／画像／ビット数・進数','認証／表の管理�
 for indices,label in [(range(2),'非プログラミング'),(range(2,5),'プログラミング')]:
  rows=''.join(f'<a class="course-row" href="lesson{i+1}.html"><span class="number">第{i+1}回</span><div><h2>{lessons[i]["title"]}</h2><p>{topics[i]}</p></div><span class="row-arrow" aria-hidden="true">→</span></a>'for i in indices)
  groups.append(f'<section class="contents-group"><h2 class="group-label">{label}</h2>{rows}</section>')
-content='<div class="course-contents"><h2 class="contents-title">講習内容</h2><div class="course-menu">'+''.join(groups)+'</div><div class="home-links"><a href="dncl-lab.html">DNCLラボ</a><a href="practice.html">自主課題</a><a href="sources.html">問題の出典</a></div><p class="material-note">過去問は各回の配布セットを使用。</p></div>'
+content='<div class="course-contents"><h2 class="contents-title">講習内容</h2><div class="course-menu">'+''.join(groups)+'</div><div class="home-links"><a href="dncl-lab.html">DNCLラボ</a><a href="practice.html">自主課題</a><a href="sources.html">問題の出典</a></div><p class="material-note">過去問は配布プリント、または配布セットPDFを使用。各単元でPDFを読み込むと、画面内で問題を確認できます。</p></div>'
 (D/'index.html').write_text((oldhome[:a]+content+oldhome[b:]).replace('90分 × 4回','90分 × 5回').replace('90分×4回','90分×5回').replace('</head>','<link rel="stylesheet" href="assets/classroom.css"></head>'))
 # Teacher: allocation, timing, homework, and packet production in one place.
 body='<header class="home-top"><a href="index.html">教材一覧</a><strong>教員用資料</strong></header><main class="document"><h1>5回の授業と問題の割り振り</h1><p>90分×5回。非プログラミング2回、プログラミング3回。過去問は配布セット、導入練習とDNCLラボは画面で扱う。</p><a class="button" href="print-prepare.html">配布セットの印刷準備</a><p class="note">公式PDF3種類を読み込むと、各回の必要ページを授業順にまとめられる。公式問題本文を含む配布セットは、利用者の端末内で作成する。</p><label for="guide-picker">回<select id="guide-picker">'+''.join(f'<option value="{i}">第{i+1}回：{l["title"]}</option>'for i,l in enumerate(lessons))+'</select></label>'
@@ -109,6 +109,6 @@ if path.exists():
 import re
 for page in D.glob('*.html'):
  text=page.read_text()
- text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261217-7\2',text)
- text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261217-7\2',text)
+ text=re.sub(r'((?:href|src)="assets/[^"?]+\.(?:css|mjs|js))(")',r'\1?v=20261218-8\2',text)
+ text=re.sub(r"(from ['\"]\./assets/[^'\"]+\.mjs)(['\"])",r'\1?v=20261218-8\2',text)
  page.write_text(text)
