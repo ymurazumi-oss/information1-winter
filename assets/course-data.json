@@ -2,7 +2,7 @@
   "lessons": [
     {
       "number": 3,
-      "title": "DNCL・代入・条件分岐",
+      "title": "DNCL・代入・分岐・繰り返し",
       "category": "プログラミング",
       "units": [
         {
@@ -40,20 +40,6 @@
           "printPrompt": "x・y・goukeiの値と出力を予想しなさい。その後、x=20へ変更し、出力を確認しなさい。"
         },
         {
-          "id": "chain",
-          "title": "変数の上書き",
-          "type": "lab",
-          "program": "summer-0-1",
-          "intro": "同じ変数へ再び代入すると値が上書きされる。右辺では、その行の実行直前の値を使う。",
-          "prompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。",
-          "answer": "<p>3→8→16→12、出力12。変更後は8×8−4=60。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "夏・プログラミング第1回 問題2",
-          "ordinal": 3,
-          "day": 3,
-          "printPrompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。"
-        },
-        {
           "id": "branch",
           "title": "条件分岐",
           "type": "lab",
@@ -63,33 +49,10 @@
           "answer": "<p>順に合格・不合格・合格。tokuten > 60、またはtokuten >= 61。</p>",
           "hint": "各行を実行する直前と直後の値を記録する。",
           "sourceNote": "夏・プログラミング第1回 問題4",
-          "ordinal": 4,
+          "ordinal": 3,
           "day": 3,
           "printPrompt": "68点・55点・60点の出力を予想しなさい。その後、61点から合格とする条件へ変更しなさい。"
-        }
-      ],
-      "routes": {
-        "notation": "lesson3.html",
-        "assign": "lesson3.html",
-        "chain": "lesson3.html",
-        "branch": "lesson3.html",
-        "sum": "lesson4.html",
-        "array-read": "lesson4.html",
-        "array-update": "lesson4.html",
-        "array": "lesson4.html",
-        "array-total": "lesson4.html",
-        "parallel": "lesson5.html",
-        "P01": "lesson5.html",
-        "group": "lesson5.html",
-        "P02": "lesson5.html"
-      },
-      "packet": []
-    },
-    {
-      "number": 4,
-      "title": "繰り返し・配列",
-      "category": "プログラミング",
-      "units": [
+        },
         {
           "id": "sum",
           "title": "繰り返しと合計",
@@ -100,10 +63,35 @@
           "answer": "<p>1、3、6、10、15。出力15。終点10なら55。</p>",
           "hint": "各行を実行する直前と直後の値を記録する。",
           "sourceNote": "夏・プログラミング第1回 問題6",
-          "ordinal": 1,
-          "day": 4,
+          "ordinal": 4,
+          "day": 3,
           "printPrompt": "加算直後のgoukeiと最後の出力を予想しなさい。その後、終点を10に変えて実行しなさい。"
-        },
+        }
+      ],
+      "routes": {
+        "notation": "lesson3.html",
+        "assign": "lesson3.html",
+        "branch": "lesson3.html",
+        "sum": "lesson3.html",
+        "array-read": "lesson4.html",
+        "array": "lesson4.html",
+        "array-total": "lesson4.html",
+        "array-even": "lesson4.html",
+        "chain": "advanced.html",
+        "array-update": "advanced.html",
+        "parallel": "advanced.html",
+        "P01": "advanced.html",
+        "group": "advanced.html",
+        "P02": "advanced.html",
+        "max": "advanced.html"
+      },
+      "packet": []
+    },
+    {
+      "number": 4,
+      "title": "配列と集計",
+      "category": "プログラミング",
+      "units": [
         {
           "id": "array-read",
           "title": "添字と要素",
@@ -114,23 +102,9 @@
           "answer": "<p>Data[2]=20、Data[0]=12。添字2は先頭から3番目。</p>",
           "hint": "各行を実行する直前と直後の値を記録する。",
           "sourceNote": "夏・プログラミング第2回 問題1",
-          "ordinal": 2,
+          "ordinal": 1,
           "day": 4,
           "printPrompt": "Data[2]の値を予想しなさい。その後、参照する添字を0に変更し、結果を確認しなさい。"
-        },
-        {
-          "id": "array-update",
-          "title": "配列要素の更新",
-          "type": "lab",
-          "program": "summer-1-1",
-          "intro": "Data[1]は先頭から2番目の要素を表す。指定した要素だけを上書きする。",
-          "prompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。",
-          "answer": "<p>[4,12,2]。5を加える場合は[4,14,2]。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "夏・プログラミング第2回 問題2",
-          "ordinal": 3,
-          "day": 4,
-          "printPrompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。"
         },
         {
           "id": "array",
@@ -142,7 +116,7 @@
           "answer": "<p>(0,6)、(1,3)、(2,8)、(3,4)。4回。要素を一つ増やすと5回。</p>",
           "hint": "各行を実行する直前と直後の値を記録する。",
           "sourceNote": "夏・プログラミング第2回 問題3",
-          "ordinal": 4,
+          "ordinal": 2,
           "day": 4,
           "printPrompt": "添字と表示される値の組を順に予想しなさい。その後、要素を一つ追加し、繰り返し回数を確認しなさい。"
         },
@@ -156,106 +130,166 @@
           "answer": "<p>4、11、14、20。5を追加すると25。</p>",
           "hint": "各行を実行する直前と直後の値を記録する。",
           "sourceNote": "夏・プログラミング第2回 問題4から条件分岐を外し、配列の値も変更した改題",
-          "ordinal": 5,
+          "ordinal": 3,
           "day": 4,
           "printPrompt": "加算直後のgoukeiを順に予想しなさい。その後、配列へ5を追加して合計を求めなさい。"
-        }
-      ],
-      "routes": {
-        "notation": "lesson3.html",
-        "assign": "lesson3.html",
-        "chain": "lesson3.html",
-        "branch": "lesson3.html",
-        "sum": "lesson4.html",
-        "array-read": "lesson4.html",
-        "array-update": "lesson4.html",
-        "array": "lesson4.html",
-        "array-total": "lesson4.html",
-        "parallel": "lesson5.html",
-        "P01": "lesson5.html",
-        "group": "lesson5.html",
-        "P02": "lesson5.html"
-      },
-      "packet": []
-    },
-    {
-      "number": 5,
-      "title": "複数の配列・入力・集計",
-      "category": "プログラミング",
-      "units": [
-        {
-          "id": "parallel",
-          "title": "同じ添字の情報",
-          "type": "lab",
-          "program": "summer-1-4",
-          "intro": "複数の配列で同じ添字を使うと、同じ人に対応する項目を取り出せる。この例は0始まり。",
-          "prompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。",
-          "answer": "<p>添字2はC・種類1・重さ5。添字1はB・種類2・重さ7。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "夏・プログラミング第2回 問題5",
-          "ordinal": 1,
-          "day": 5,
-          "printPrompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。"
         },
         {
-          "id": "P01",
-          "title": "配列への入力",
+          "id": "array-even",
+          "title": "条件を満たす要素の合計",
           "type": "lab",
-          "program": "P01",
-          "intro": "ここから添字1始まり。Iremonoは入れ物、Shuruiはごみの種類、Keiryouは計量値を保存する。配列(40,0)は0を40個用意する。",
-          "prompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。",
-          "answer": "<p>Iremono[2]=1、Shurui[2]=2、Keiryou[2]=717。出席番号を3に変えると、それぞれ添字3へ保存する。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
-          "ordinal": 2,
-          "day": 5,
-          "printPrompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。"
-        },
-        {
-          "id": "group",
-          "title": "種類別の合計",
-          "type": "lab",
-          "program": "group",
-          "intro": "種類1と種類2の合計を別々に用意し、対応する方へ重さを加える。添字は1始まり。",
-          "prompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。",
-          "answer": "<p>初期値は27、17。最初を種類2へ変えると15、29。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "ごみ拾いの集計処理へ進むための自作導入",
-          "ordinal": 3,
-          "day": 5,
-          "printPrompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。"
-        },
-        {
-          "id": "P02",
-          "title": "容器の補正と集計",
-          "type": "lab",
-          "program": "P02",
-          "intro": "入れ物1は350gのバケツ、2は袋。袋の重さは考えない。種類1は可燃、2は不燃である。原題は40人だが、このラボは先頭5人の学習用データを使う。",
-          "prompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。",
-          "answer": "<p>各人112、874、367、856、303g。可燃1271g、不燃1241g。バケツ300gなら可燃1321g、不燃1341g。</p>",
-          "hint": "各行を実行する直前と直後の値を記録する。",
-          "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
+          "program": "summer-1-3",
+          "intro": "a % bはaをbで割った余りである。偶数を2で割った余りは0となる。条件を満たす要素だけを合計する。",
+          "prompt": "加算した直後のgoukeiを順に予想しなさい。その後、条件を奇数の判定に変更し、出力を確認しなさい。",
+          "answer": "<p>加算直後は4、14、22。出力22。条件をData[i] % 2 == 1に変えると、7＋3＝10。</p>",
+          "hint": "条件が偽の回には、合計を更新しない。",
+          "sourceNote": "夏・プログラミング第2回 問題4",
           "ordinal": 4,
-          "day": 5,
-          "printPrompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。"
+          "day": 4,
+          "printPrompt": "加算した直後のgoukeiを順に予想しなさい。その後、条件を奇数の判定に変更し、出力を確認しなさい。"
         }
       ],
       "routes": {
         "notation": "lesson3.html",
         "assign": "lesson3.html",
-        "chain": "lesson3.html",
         "branch": "lesson3.html",
-        "sum": "lesson4.html",
+        "sum": "lesson3.html",
         "array-read": "lesson4.html",
-        "array-update": "lesson4.html",
         "array": "lesson4.html",
         "array-total": "lesson4.html",
-        "parallel": "lesson5.html",
-        "P01": "lesson5.html",
-        "group": "lesson5.html",
-        "P02": "lesson5.html"
+        "array-even": "lesson4.html",
+        "chain": "advanced.html",
+        "array-update": "advanced.html",
+        "parallel": "advanced.html",
+        "P01": "advanced.html",
+        "group": "advanced.html",
+        "P02": "advanced.html",
+        "max": "advanced.html"
       },
       "packet": []
     }
-  ]
+  ],
+  "advanced": {
+    "number": 0,
+    "title": "発展課題（第4回後・任意）",
+    "category": "発展課題",
+    "units": [
+      {
+        "id": "chain",
+        "title": "変数の上書き",
+        "type": "lab",
+        "program": "summer-0-1",
+        "intro": "同じ変数へ再び代入すると値が上書きされる。右辺では、その行の実行直前の値を使う。",
+        "prompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。",
+        "answer": "<p>3→8→16→12、出力12。変更後は8×8−4=60。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "夏・プログラミング第1回 問題2",
+        "ordinal": 1,
+        "day": 4,
+        "printPrompt": "各行の後のxと最後の出力を予想しなさい。その後、x=x*2の行をx=x*xへ変更して結果を確認しなさい。"
+      },
+      {
+        "id": "array-update",
+        "title": "配列要素の更新",
+        "type": "lab",
+        "program": "summer-1-1",
+        "intro": "Data[1]は先頭から2番目の要素を表す。指定した要素だけを上書きする。",
+        "prompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。",
+        "answer": "<p>[4,12,2]。5を加える場合は[4,14,2]。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "夏・プログラミング第2回 問題2",
+        "ordinal": 2,
+        "day": 4,
+        "printPrompt": "実行後の配列を予想しなさい。その後、加える数を3から5へ変更しなさい。"
+      },
+      {
+        "id": "parallel",
+        "title": "同じ添字の情報",
+        "type": "lab",
+        "program": "summer-1-4",
+        "intro": "複数の配列で同じ添字を使うと、同じ人に対応する項目を取り出せる。この例は0始まり。",
+        "prompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。",
+        "answer": "<p>添字2はC・種類1・重さ5。添字1はB・種類2・重さ7。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "夏・プログラミング第2回 問題5",
+        "ordinal": 3,
+        "day": 4,
+        "printPrompt": "添字2の人・種類・重さを予想しなさい。その後、添字を1へ変更して確認しなさい。"
+      },
+      {
+        "id": "P01",
+        "title": "配列への入力",
+        "type": "lab",
+        "program": "P01",
+        "intro": "ここから添字1始まり。Iremonoは入れ物、Shuruiはごみの種類、Keiryouは計量値を保存する。配列(40,0)は0を40個用意する。",
+        "prompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。",
+        "answer": "<p>Iremono[2]=1、Shurui[2]=2、Keiryou[2]=717。出席番号を3に変えると、それぞれ添字3へ保存する。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
+        "ordinal": 4,
+        "day": 4,
+        "printPrompt": "入力データを開き、初期値（出席番号2・入れ物1・種類2・717g）の保存先を予想しなさい。その後、出席番号を3に変えて確認しなさい。"
+      },
+      {
+        "id": "group",
+        "title": "種類別の合計",
+        "type": "lab",
+        "program": "group",
+        "intro": "種類1と種類2の合計を別々に用意し、対応する方へ重さを加える。添字は1始まり。",
+        "prompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。",
+        "answer": "<p>初期値は27、17。最初を種類2へ変えると15、29。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "ごみ拾いの集計処理へ進むための自作導入",
+        "ordinal": 5,
+        "day": 4,
+        "printPrompt": "種類1・種類2の合計を予想しなさい。その後、Kindの最初の要素を2へ変更して実行しなさい。"
+      },
+      {
+        "id": "P02",
+        "title": "容器の補正と集計",
+        "type": "lab",
+        "program": "P02",
+        "intro": "入れ物1は350gのバケツ、2は袋。袋の重さは考えない。種類1は可燃、2は不燃である。原題は40人だが、このラボは先頭5人の学習用データを使う。",
+        "prompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。",
+        "answer": "<p>各人112、874、367、856、303g。可燃1271g、不燃1241g。バケツ300gなら可燃1321g、不燃1341g。</p>",
+        "hint": "各行を実行する直前と直後の値を記録する。",
+        "sourceNote": "夏の実戦問題「ごみ拾い」（2025年度追・再試験）を基にした学習用設問",
+        "ordinal": 6,
+        "day": 4,
+        "printPrompt": "各人のごみ重量と、可燃・不燃の合計を予想しなさい。その後、バケツの重さを350gから300gへ変更し、合計の違いを確認しなさい。"
+      },
+      {
+        "id": "max",
+        "title": "最大値と位置",
+        "type": "lab",
+        "program": "max",
+        "intro": "最大値の位置をbestに保存し、より大きい値が見つかったときだけ更新する。この問題は添字0始まり。",
+        "prompt": "出力を予想しなさい。その後、配列を[9, 4, 9, 7]に変え、比較を > と >= にしたときのbestを比べなさい。",
+        "answer": "<p>初期値の出力は3, 12。[9,4,9,7]では > の場合0、>= の場合2。</p>",
+        "hint": "条件が偽の回には、合計を更新しない。",
+        "sourceNote": "夏・プログラミング第2回の探索問題を基にした学習用設問",
+        "ordinal": 7,
+        "day": 4,
+        "printPrompt": "出力を予想しなさい。その後、配列を[9, 4, 9, 7]に変え、比較を > と >= にしたときのbestを比べなさい。"
+      }
+    ],
+    "routes": {
+      "notation": "lesson3.html",
+      "assign": "lesson3.html",
+      "branch": "lesson3.html",
+      "sum": "lesson3.html",
+      "array-read": "lesson4.html",
+      "array": "lesson4.html",
+      "array-total": "lesson4.html",
+      "array-even": "lesson4.html",
+      "chain": "advanced.html",
+      "array-update": "advanced.html",
+      "parallel": "advanced.html",
+      "P01": "advanced.html",
+      "group": "advanced.html",
+      "P02": "advanced.html",
+      "max": "advanced.html"
+    },
+    "packet": []
+  }
 }
