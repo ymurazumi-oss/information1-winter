@@ -1,6 +1,7 @@
+import {SUPPLEMENT_PROGRAMS} from './supplement-programs.mjs?v=20261222-supp24';
 import {EXTRA_PROGRAMS} from './extra-programs.mjs?v=20261222-expanded';
 import {runProgram} from './dncl-runtime.mjs?v=20261222-expanded';import {WINTER_PROGRAMS} from './winter-programs.mjs?v=20261222-expanded';import {SUMMER_LESSONS,summerProgram} from './summer-catalogue.mjs?v=20261222-expanded';
-export const PROGRAMS=[...WINTER_PROGRAMS,...EXTRA_PROGRAMS,...SUMMER_LESSONS.flatMap((g,gi)=>g.items.map((_,i)=>{const {reference,...p}=summerProgram(gi,i);return p;}))];
+export const PROGRAMS=[...WINTER_PROGRAMS,...SUPPLEMENT_PROGRAMS,...EXTRA_PROGRAMS,...SUMMER_LESSONS.flatMap((g,gi)=>g.items.map((_,i)=>{const {reference,...p}=summerProgram(gi,i);return p;}))];
 export const getProgram=id=>PROGRAMS.find(x=>x.id===(id==='P02'?'summer-1-6':id))||WINTER_PROGRAMS[0];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const display=v=>Array.isArray(v)?JSON.stringify(v):String(v);
 export function mountEditor(root,programId='assign',saved=null,{storage=true,context='catalogue',stepFirst=false}={}){const initial=getProgram(programId),key='winter-dncl-v6:'+context+':'+initial.id;let remembered=null;try{if(storage&&!saved)remembered=JSON.parse(localStorage.getItem(key)||(context==='catalogue'?localStorage.getItem('winter-dncl-v5:'+initial.id):null)||'null');}catch{}
