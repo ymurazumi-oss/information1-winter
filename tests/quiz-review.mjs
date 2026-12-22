@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {QUESTIONS} from '../assets/quiz-data.mjs';
+import {TERMS} from '../assets/glossary-data.mjs';
+import {runProgram} from '../assets/dncl-runtime.mjs';
+const q=term=>QUESTIONS.find(q=>q.term===term);
+assert.equal(QUESTIONS.length,163);assert.equal(TERMS.length,163);
+for(const t of TERMS){const ex=QUESTIONS.find(q=>q.id===t.id);assert.equal(ex.term,t.term);assert.equal(ex.core,t.core);assert.equal(ex.category,t.category);assert.equal(new Set(ex.choices).size,4);assert.ok(ex.choices.includes(ex.correct));}
+const out=s=>runProgram(s).frames.at(-1).output.at(-1);
+const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+assert.equal(q('ビット').correct,`${Math.ceil(Math.log2(17))}ビット`);
+assert.equal(q('バイト').correct,`${24/8}バイト`);
+assert.equal(q('中央値').correct,String([3,5,7,9,100].sort((a,b)=>a-b)[2]));
+assert.equal(q('人口当たり').correct,`${16/8000*10000}店舗`);
+assert.equal(q('2進法').correct,String(parseInt('101',2)));
+assert.equal(q('量子化ビット数').correct,`${2**4}段階`);
+assert.equal(q('平均値').correct,String(mean([3,5,7])));
+const xs=[2,2,3,7],count=new Map();xs.forEach(x=>count.set(x,(count.get(x)||0)+1));assert.equal(q('最頻値').correct,String([...count].sort((a,b)=>b[1]-a[1])[0][0]));
+const vals=[2,4],mu=mean(vals);assert.equal(q('分散').correct,String(mean(vals.map(x=>(x-mu)**2))));
+assert.equal(q('標準偏差').correct,String(Math.sqrt(9)));
+assert.equal(q('四分位範囲').correct,String(18-8));assert.equal(q('残差').correct,String(75-70));assert.equal(q('範囲').correct,String(Math.max(2,5,9,12)-Math.min(2,5,9,12)));
+assert.equal(q('代入 =').correct,out('x=3\nx=x+2\n表示する(x)'));
+assert.equal(q('添字').correct,out('Data=[4,7,3]\n表示する(Data[1])'));
+assert.equal(q('二重ループ').correct,out('s=0\ni を 1 から 2 まで繰り返す:\n    j を 1 から 3 まで繰り返す:\n        s=s+1\n表示する(s)')+'回');
+assert.equal(q('最大値探索').correct,out('best=5\ni を 0 から 1 まで繰り返す:\n    A=[5,9,4,12]\n    もし A[i] > best ならば:\n        best=A[i]\n表示する(best)'));
+// Regressions for concrete semantic defects found in the question/option review.
+const noChoices=(term,excluded)=>excluded.forEach(x=>assert.ok(!q(term).choices.includes(x),`${term}: ${x}`));
+noChoices('圧縮',['可逆圧縮','非可逆圧縮']);noChoices('暗号化',['共通鍵暗号方式','公開鍵暗号方式']);noChoices('無作為抽出',['標本調査']);noChoices('認可',['アクセス制御']);noChoices('主キー',['フィールド']);noChoices('更新',['代入 =']);
+assert.ok(!q('引用').question.includes('引用'));assert.equal(new Set(QUESTIONS.map(q=>q.question)).size,163);
+for(const term of ['名義尺度','順序尺度','間隔尺度','比例尺度'])assert.deepEqual(new Set(q(term).choices),new Set(['名義尺度','順序尺度','間隔尺度','比例尺度']));
+console.log('PASS: 163 mappings, independent numeric/DNCL answers, and regressions for ambiguous parent/subtype choices');

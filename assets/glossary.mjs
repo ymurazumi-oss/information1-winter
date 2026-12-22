@@ -1,4 +1,4 @@
-import {TERMS} from './glossary-data.mjs?v=20261222-broad';
+import {TERMS} from './glossary-data.mjs?v=20261222-reviewed';
 const $=id=>document.getElementById(id),size=20;let page=0;
 const params=new URLSearchParams(location.search);if(['all','core','additional'].includes(params.get('scope')))$('term-scope').value=params.get('scope');if([...$('term-category').options].some(o=>o.value===params.get('category')))$('term-category').value=params.get('category');$('term-search').value=params.get('q')||'';
 function filtered(){const scope=$('term-scope').value,category=$('term-category').value,q=$('term-search').value.trim().toLowerCase();return TERMS.filter(t=>(scope==='all'||(scope==='core'?t.core:!t.core))&&(category==='all'||t.category===category)&&(!q||[t.term,t.definition,t.point].join(' ').toLowerCase().includes(q)));}
