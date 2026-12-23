@@ -7,3 +7,4 @@
 #question{white-space:pre-line}
 
 .mode-label{display:block;font-size:.95rem;font-weight:650}.mode-label select{display:block;min-height:44px;width:100%;margin-top:6px;padding:8px;background:#fff;border:1px solid #aaa;font:inherit}.question-material{white-space:pre-line;border-left:3px solid #aaa;padding:10px 14px;background:#f7f7f7}.question-code{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;font-size:.92rem;line-height:1.8;background:#f5f5f5;padding:14px;border:1px solid #ccc}#feedback details{margin-top:12px}#feedback summary{cursor:pointer;min-height:40px;display:list-item}#feedback li{margin-bottom:10px}#feedback ol{padding-left:24px}
+.question-code{white-space:pre;overflow-x:auto;overflow-wrap:normal}@media(max-width:600px){.question-code{font-size:.85rem;padding:10px}}
