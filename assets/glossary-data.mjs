@@ -3,37 +3,50 @@ export const TERMS=[
     "id": "term-01",
     "term": "ビット",
     "definition": "0か1の一つの状態を表す単位。nビットで2ⁿ通り。",
-    "point": "17種類なら5ビット。",
+    "point": "nビットで2のn乗通りを区別できる。データ量と通信速度の単位を区別する。",
     "category": "デジタル化",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "一つのスイッチのONとOFFを0と1に対応させる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "二択だけを表せる最小の箱。"
   },
   {
     "id": "term-02",
     "term": "バイト",
     "definition": "1バイトは8ビット。",
-    "point": "16ビット＝2バイト。",
+    "point": "1バイトは8ビット。bitとbyteを取り違えない。",
     "category": "デジタル化",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "写真の容量をMB、文書の容量をKBで確認する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-03",
     "term": "ラスタ形式",
     "definition": "画素の集まりで画像を表す。",
-    "point": "写真。大きく拡大すると画素が目立つ。",
+    "point": "画素数と、表示・印刷する大きさを合わせて考える。",
     "category": "デジタル化",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "スマートフォンで撮った写真を拡大すると、画像を構成する画素の一つ一つが見えてくる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "小さな色付きタイルを並べたモザイク画。",
+    "analogyNote": "タイルのたとえは画素の集まりを表すもの。画像の圧縮形式の違いまで説明するものではない。"
   },
   {
     "id": "term-04",
     "term": "ベクタ形式",
     "definition": "線・図形の位置や形を数値で表す。",
-    "point": "ロゴや図形。",
+    "point": "ラスタ形式・ベクタ形式という表現の違いと、圧縮の可逆・非可逆は別の観点である。",
     "category": "デジタル化",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "線や円で作った校章を、小さな名札にも大きな掲示にも、輪郭を滑らかに描き直して使う。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "線の位置や形を指定した設計図から、大きさに合わせて描き直すような仕組み。",
+    "analogyNote": "保存するのは線や図形の情報であり、写真の見えていない細部を作り出すわけではない。"
   },
   {
     "id": "term-05",
@@ -42,7 +55,9 @@ export const TERMS=[
     "point": "私的な複製とWeb公開を区別する。",
     "category": "情報社会",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "撮影した写真を学校サイトで使う際、撮影者の権利や利用条件を確認する。写っている人への配慮は別にも必要である。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-06",
@@ -51,34 +66,43 @@ export const TERMS=[
     "point": "ログイン時の確認。",
     "category": "セキュリティ",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "学校アカウントとパスワードで、利用者本人かを確認する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "入口で身分証を見せて、誰であるかを確かめる。"
   },
   {
     "id": "term-07",
     "term": "知識認証",
     "definition": "本人が知っている情報を使う。",
-    "point": "パスワード。",
+    "point": "別のパスワードを追加しても、知識という同じ種類の要素を増やしたことになる。",
     "category": "セキュリティ",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "学校アカウントへログインするとき、自分が覚えているパスワードを入力する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-08",
     "term": "所有物認証",
     "definition": "本人が持っている物を使う。",
-    "point": "登録済み端末に届くコード。",
+    "point": "確認コードの文字を覚えているかではなく、登録した端末などを所持しているかに注目する。",
     "category": "セキュリティ",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "パスワードの入力後、登録済みスマートフォンに届いた確認コードを使う。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-09",
     "term": "生体認証",
     "definition": "身体の特徴を使う。",
-    "point": "指紋・顔。",
+    "point": "身体の特徴を使う認証。覚えている情報や、持っている物による認証と区別する。",
     "category": "セキュリティ",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "端末のロックを、自分の指紋や顔の特徴を使って解除する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-10",
@@ -87,7 +111,9 @@ export const TERMS=[
     "point": "パスワード＋登録端末。",
     "category": "セキュリティ",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "パスワードに加えて、登録済みスマートフォンを所持していることも確認する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-11",
@@ -96,7 +122,11 @@ export const TERMS=[
     "point": "通信の宛先を指定する。",
     "category": "ネットワーク",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "家庭のWi-FiにつながるスマートフォンやPCの接続点に、通信先を区別する番号が割り当てられる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "ネットワーク上の住所に近い役割。ただし、一つの機器に一つとは限らない。",
+    "analogyNote": "機器が複数の接続先を持つことや、接続に応じて番号が変わることもある。住所と全く同じ仕組みではない。"
   },
   {
     "id": "term-12",
@@ -105,7 +135,11 @@ export const TERMS=[
     "point": "Webサイトへ接続するときに使う。",
     "category": "ネットワーク",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "ブラウザにWebサイト名を入力すると、接続先のIPアドレスが調べられる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "名前から電話番号を探す電話帳。",
+    "analogyNote": "名前と接続先を調べる役割のたとえ。Webページ本体を運ぶ役割とは別である。"
   },
   {
     "id": "term-13",
@@ -114,16 +148,21 @@ export const TERMS=[
     "point": "送受信する側で約束をそろえる。",
     "category": "ネットワーク",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "メール送信やWeb閲覧では、それぞれ決められた通信手順を使う。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "言語や交通ルールのように、通信相手同士が共有する約束。"
   },
   {
     "id": "term-14",
     "term": "構造化",
     "definition": "情報のまとまりや関係を整理する。",
-    "point": "見出しと箇条書きを使う。",
+    "point": "文字を飾るだけでなく、まとまりや関係が読み手へ伝わるように整理する。",
     "category": "情報社会",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "行事案内を「日時」「場所」「持ち物」に分け、見出しごとに内容をまとめる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-15",
@@ -132,7 +171,10 @@ export const TERMS=[
     "point": "色に加え文字・記号も使う。",
     "category": "情報社会",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "色だけで正誤を示さず、記号や文字も併用して色覚にかかわらず判断できるようにする。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "入口を階段だけでなくスロープでも用意する。"
   },
   {
     "id": "term-16",
@@ -141,7 +183,11 @@ export const TERMS=[
     "point": "全校生徒と抽出した100人。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "全校生徒の通学時間を知りたいとき、全校生徒が母集団、実際に選んで調べた100人が標本になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "鍋全体の味を調べるために取る一さじ。鍋全体が母集団、一さじが標本に当たる。",
+    "analogyNote": "偏った場所だけを取れば全体の味は分からない。実際の調査でも、選び方を検討する必要がある。"
   },
   {
     "id": "term-17",
@@ -150,7 +196,9 @@ export const TERMS=[
     "point": "評価を押し付ける言い方に注意。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "「便利だと思いませんか」のように、賛成を促す言い方で尋ねる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-18",
@@ -159,7 +207,9 @@ export const TERMS=[
     "point": "分かりやすく楽しかったか。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "「授業は分かりやすく楽しかったですか」と一度に二つを尋ねる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-19",
@@ -168,7 +218,9 @@ export const TERMS=[
     "point": "測定結果の0とは区別する。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "アンケートで年齢欄が空白になっている。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-20",
@@ -177,7 +229,9 @@ export const TERMS=[
     "point": "入力ミスかどうか確認する。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "入力ミスで身長が1700cmになっている場合や、実際に極端な記録がある場合。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-21",
@@ -186,7 +240,11 @@ export const TERMS=[
     "point": "極端な値の影響を受けにくい。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "通学時間が10、12、12、14、42分なら中央値は12分。平均値18分と比べ、42分の影響を受けにくい。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "列の真ん中に立っている人を見る。",
+    "analogyNote": "データが偶数個なら、中央の二つの値の平均を取る。実際に観測した値とは限らない。"
   },
   {
     "id": "term-22",
@@ -195,7 +253,11 @@ export const TERMS=[
     "point": "第2四分位数は中央値。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "得点を小さい順に並べ、全体を四つに区切る位置を求める。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "並んだ列を四つのグループへ分ける三つの仕切り。",
+    "analogyNote": "同じ値が多い場合などは、機械的に四つの同数グループへ分けるだけでは説明できない。求め方は問題の指定に従う。"
   },
   {
     "id": "term-23",
@@ -204,7 +266,9 @@ export const TERMS=[
     "point": "一つの量の分布を比較する。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "複数クラスの得点分布を並べ、中央値や中央50％の広がりを比較する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-24",
@@ -213,7 +277,9 @@ export const TERMS=[
     "point": "個々の対応関係を見る。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "勉強時間と得点を一人ずつ点で表し、二つの量の関係を見る。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-25",
@@ -222,7 +288,9 @@ export const TERMS=[
     "point": "−1から1。0付近では直線的関係が弱い。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "勉強時間と得点の直線的な関係の向きと強さを一つの数で比べる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-26",
@@ -231,16 +299,20 @@ export const TERMS=[
     "point": "相関だけで原因とは言えない。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "暑い日にアイスの売上と熱中症の搬送者数がともに増えても、アイスが熱中症の原因だとは決められない。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-27",
     "term": "人口当たり",
     "definition": "人口を分母として規模をそろえた値。",
-    "point": "店舗数÷人口×10000。",
+    "point": "比較するときは、分母と「何人当たりか」の基準をそろえる。",
     "category": "データ活用",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "人口2万人で30店舗の町は、人口1万人当たりでは15店舗。町の規模をそろえて比較する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-28",
@@ -249,7 +321,10 @@ export const TERMS=[
     "point": "xという名前に3を保存する。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "x = 5では、xという名前で値5を保存し、後の処理から参照する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "名前の付いた保管場所。同じ名前の場所へ新しい値を入れると、以前の値が置き換わる。"
   },
   {
     "id": "term-29",
@@ -258,7 +333,9 @@ export const TERMS=[
     "point": "x=x+2では以前のxに2を足す。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "xが3のときx = x + 2を実行すると、右辺の3＋2を計算し、xの値を5へ書き換える。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-30",
@@ -267,7 +344,9 @@ export const TERMS=[
     "point": "i % 2 == 0は偶数の判定。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "xが5なら、x == 5は真、x != 5は偽になる。どちらも値の比較で、xを書き換えない。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-31",
@@ -276,7 +355,9 @@ export const TERMS=[
     "point": "60 >= 60は真、60 > 60は偽。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "60点を合格に含めるならtokuten >= 60。tokuten > 60では60点を含めない。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-32",
@@ -285,7 +366,9 @@ export const TERMS=[
     "point": "もし～ならば。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "得点が60点以上なら「合格」、そうでなければ「不合格」を表示する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-33",
@@ -294,7 +377,9 @@ export const TERMS=[
     "point": "iを1から5まで変える。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "iを1、2、3と変えながら表示する処理なら、同じ表示の命令を3回実行する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-34",
@@ -303,7 +388,9 @@ export const TERMS=[
     "point": "内側の行の先頭に空白を入れる。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "「合格」の表示だけを条件分岐の内側へ字下げする。その後の「終了」の表示を字下げしなければ、条件と関係なく実行する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-35",
@@ -312,25 +399,34 @@ export const TERMS=[
     "point": "Data=[4,7,3]。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "3日分の来室者数をData = [12, 7, 20]として、一つの名前でまとめて保存する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "一つの列に並ぶ、番号付きのロッカー。番号で位置を指定し、中の値を取り出す。",
+    "analogyNote": "添字は0始まりの場合と1始まりの場合がある。問題ごとの指定を確認する。"
   },
   {
     "id": "term-36",
     "term": "添字",
     "definition": "配列内の位置を指定する番号。",
-    "point": "0始まりではData[0]が先頭。",
+    "point": "添字と、その位置に入っている値を区別する。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "Data = [12, 7, 20]が添字0始まりなら、Data[1]は2日目に対応する値7を表す。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "ロッカーの中身ではなく、どのロッカーかを示す番号。"
   },
   {
     "id": "term-37",
     "term": "要素数(A)",
     "definition": "配列Aに含まれる要素の個数。",
-    "point": "[4,7,3]なら3。最後の添字は2。",
+    "point": "要素の個数と、最後の添字は同じとは限らない。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "A = [4, 7, 3]なら要素数(A)は3。添字0始まりの場合、最後の要素を指定する添字は2になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-38",
@@ -339,25 +435,31 @@ export const TERMS=[
     "point": "合計の変数を繰り返し前に0にする。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "1から3までを合計するとき、加算の繰り返しに入る前にgoukei = 0としておく。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-39",
     "term": "商(a,b)・%",
     "definition": "整数の割り算の商・余りを求める。",
-    "point": "商(17,5)=3、17%5=2。",
+    "point": "この例の商は整数の割り算の商。小数を含む割り算の結果とは区別する。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "17個のお菓子を5個ずつ分けると3組でき、2個余る。商(17,5)は3、17 % 5は2になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-40",
     "term": "表示・入力",
     "definition": "値を出力する処理と、外部から値を受け取る処理。",
-    "point": "表示する(x)、【整数を入力】。",
+    "point": "入力は外部から値を受け取り、表示は処理した値などを外部へ出す。",
     "category": "プログラミング",
     "core": true,
-    "source": "冬期講習の用語集"
+    "source": "冬期講習の用語集",
+    "example": "入力で受け取った整数5をxへ保存し、表示する(x)で画面へ5を出力する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-41",
@@ -366,7 +468,10 @@ export const TERMS=[
     "point": "確証バイアスは人の心理的傾向、フィルターバブルは情報が選ばれる環境に注目する。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "動画サイトで、以前見たものと似た意見の動画ばかりがおすすめに並ぶ。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "好みに合わせて並べられた本棚では、別の種類の本が目に入りにくくなるような状態。"
   },
   {
     "id": "term-42",
@@ -375,7 +480,9 @@ export const TERMS=[
     "point": "検索結果そのものより、受け取る側の判断の偏りに注目する。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "応援しているチームに有利な判定だけは正しいと思い、不利な判定だけを疑う。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-43",
@@ -384,7 +491,10 @@ export const TERMS=[
     "point": "人の集団内で意見が反響する点がフィルターバブルとの違い。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "同じ考えの人だけが集まるSNSで、似た投稿が共有され続ける。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "同じ声が何度も返ってくる反響する部屋。"
   },
   {
     "id": "term-44",
@@ -393,7 +503,9 @@ export const TERMS=[
     "point": "技術の利点だけでなく、格差・権利・安全性も合わせて考える。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "オンライン授業、電子決済、交通系ICカードなど、社会の仕組みが情報システムによって支えられている。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-45",
@@ -402,7 +514,9 @@ export const TERMS=[
     "point": "物質やエネルギーとは異なる性質を問う設問に注意する。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "写真ファイルを友達へ送っても、自分の端末から元の写真はなくならない。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-46",
@@ -411,7 +525,10 @@ export const TERMS=[
     "point": "単なる端末所有の差に限定しない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "端末があっても、通信環境や操作技能が不足するとオンライン手続を利用しにくい。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "図書館があっても、場所や使い方を知らなければ本へたどり着けない。"
   },
   {
     "id": "term-47",
@@ -420,7 +537,10 @@ export const TERMS=[
     "point": "著作権・産業財産権などの上位概念。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "自分で作った楽曲には著作権、新しい発明には特許権、商品の名前やロゴには商標権が関わる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "知的な成果を守る大きな傘の下に、著作権や特許権がある。"
   },
   {
     "id": "term-48",
@@ -429,7 +549,9 @@ export const TERMS=[
     "point": "引用部分を明確に区別し、原則として出所も明示する。文章を少し変えるだけでは引用にならない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "レポートで、公表された他者の文章を自分の考察に必要な範囲で区別して用い、出所も示す。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-49",
@@ -438,7 +560,10 @@ export const TERMS=[
     "point": "他の情報と容易に照合して特定できる場合も含む。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "氏名だけでなく、顔写真や、他の情報との組合せによって本人が分かる情報も確認の対象になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "一つでは分からないパズルのピースも、組み合わせると本人が見える。"
   },
   {
     "id": "term-50",
@@ -447,7 +572,10 @@ export const TERMS=[
     "point": "加工の程度により再識別の可能性が残る。「匿名化」しただけで、法律上の匿名加工情報になるとは限らない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "公開用のアンケートから氏名を削除し、年齢を年代へまとめる。ただし、他の項目との組合せも確認する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "名札を外しても、制服や所属から本人が分かる場合がある。"
   },
   {
     "id": "term-51",
@@ -456,7 +584,9 @@ export const TERMS=[
     "point": "色や装飾だけでなく、構造・導線・可読性を含む。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "文化祭サイトで、来場者が時刻表や会場案内へ迷わず進める構成を考える。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-52",
@@ -465,7 +595,9 @@ export const TERMS=[
     "point": "アクセシビリティとは評価の焦点が異なる。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "よく使う提出ボタンが見つけやすく、少ない操作で課題を提出できる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-53",
@@ -474,7 +606,9 @@ export const TERMS=[
     "point": "情報を疑うだけでなく、目的に応じて選び、比較し、表現することまで含む。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "SNSの短い動画だけで判断せず、元資料や別の報道も確かめてから共有する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-54",
@@ -483,7 +617,10 @@ export const TERMS=[
     "point": "一次情報でも誤りや偏りはあり得るため、無条件に正しいとは限らない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学校で自分たちが実施したアンケートの回答データや、気象庁が公表する観測値。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "調査した現場から直接届く材料。"
   },
   {
     "id": "term-55",
@@ -492,7 +629,10 @@ export const TERMS=[
     "point": "分かりやすい一方、要約する人の解釈や省略が加わることがある。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ニュース記事が、政府統計を要約して傾向を解説する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "元の材料を別の人が整理して作った料理。元の材料と加工の両方を確かめる。"
   },
   {
     "id": "term-56",
@@ -501,7 +641,9 @@ export const TERMS=[
     "point": "発信者、根拠、更新日、目的、他の情報との一致などを複数の観点から確かめる。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "災害情報を、投稿日時や発信者、自治体の公式情報と照合する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-57",
@@ -510,7 +652,10 @@ export const TERMS=[
     "point": "個人情報と重なる部分はあるが、同じ概念ではない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "本人が知られたくない病歴や生活上の出来事を、許可なくSNSへ書かない。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "個人の生活に、他人が勝手に踏み込まないための境界線。"
   },
   {
     "id": "term-58",
@@ -519,7 +664,9 @@ export const TERMS=[
     "point": "写真に著作権上の問題がなくても、写っている人への配慮が必要な場合がある。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "文化祭の写真を学校サイトへ載せる前に、写っている人への確認を行う。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-59",
@@ -528,7 +675,9 @@ export const TERMS=[
     "point": "著作権と異なり、原則として登録などの手続きが必要。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "新しい技術は特許、商品のロゴは商標、製品の形は意匠で保護され得る。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-60",
@@ -537,7 +686,9 @@ export const TERMS=[
     "point": "Webで閲覧できるだけでなく、機械判読性や利用条件も重要。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "自治体が人口や避難所のデータを、再利用できる条件とCSVなどの形式で公開し、地域アプリで活用できるようにする。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-61",
@@ -546,7 +697,11 @@ export const TERMS=[
     "point": "連続量そのものと、記録・表現方式を区別する。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "針が連続的に動く時計や、水銀柱の高さで示す温度計。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "坂道のように値が滑らかにつながっている表し方。",
+    "analogyNote": "時計の針でも刻みながら動くものがある。ここでは滑らかに変化する量の表し方を考えている。"
   },
   {
     "id": "term-62",
@@ -555,7 +710,10 @@ export const TERMS=[
     "point": "標本化・量子化・符号化の流れと関連づける。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "体温を36.7度のような区切られた数値として記録する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "値の取り方が、連続した坂道ではなく決められた段を持つ階段に近い。"
   },
   {
     "id": "term-63",
@@ -564,7 +722,10 @@ export const TERMS=[
     "point": "標本化周波数が高いほど時間方向を細かく記録できる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "録音するとき、音の波を一定の時間間隔で測り、その時点の値を取り出す。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "動画を一定間隔で何枚もの写真として切り取る。"
   },
   {
     "id": "term-64",
@@ -573,7 +734,10 @@ export const TERMS=[
     "point": "量子化ビット数が大きいほど値の段階数が増える。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "測った音の大きさを、最も近い決められた段階の数値に置き換える。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "測った高さを、決められた刻みの目盛へ丸めて記録する。"
   },
   {
     "id": "term-65",
@@ -582,7 +746,9 @@ export const TERMS=[
     "point": "文字コードや画像・音声の表現にも用いられる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "量子化した音の大きさや文字を、保存できる0と1の並びに対応させる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-66",
@@ -591,7 +757,9 @@ export const TERMS=[
     "point": "可逆圧縮と非可逆圧縮を用途で区別する。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "写真をメッセージで送りやすい容量に小さくする。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-67",
@@ -600,7 +768,11 @@ export const TERMS=[
     "point": "文書やプログラムなど、欠落を許せない用途に向く。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "レポートのファイルをZIPにして送り、受信後に元どおり展開する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "服を畳み直して小さくするが、服そのものは捨てない。",
+    "analogyNote": "元に戻せることのたとえであり、どんなデータでも必ず小さくできるわけではない。"
   },
   {
     "id": "term-68",
@@ -609,7 +781,10 @@ export const TERMS=[
     "point": "画像・音声・動画で、品質と容量の折り合いを付ける。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "写真をJPEGで小さくし、人が気付きにくい細部の情報を減らす。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "荷物を軽くするため、重要度の低い物を手放す。"
   },
   {
     "id": "term-69",
@@ -618,7 +793,9 @@ export const TERMS=[
     "point": "コンピュータ内部の電気的な二状態と対応させやすい。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "十進法の5を、2進法では101と表す。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-70",
@@ -627,7 +804,9 @@ export const TERMS=[
     "point": "同じビット列でも文字コードの解釈が異なると文字化けが起こる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "異なる文字コードで保存・読込みをすると、文章が文字化けすることがある。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-71",
@@ -636,7 +815,10 @@ export const TERMS=[
     "point": "画素数が多いだけで、必ずしも見た目の品質が高いとは限らない。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "スマートフォンで写真を大きく拡大すると、一つ一つの色の四角が見える。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "モザイク画を作る小さなタイル。"
   },
   {
     "id": "term-72",
@@ -645,7 +827,10 @@ export const TERMS=[
     "point": "総画素数、縦横の画素数、ppiなど、文脈によって表し方が異なる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "同じ大きさで表示するなら、細かな画素を多く使う画像ほど細部を表しやすい。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "方眼紙の目が細かいほど、曲線を細かく描ける。"
   },
   {
     "id": "term-73",
@@ -654,7 +839,9 @@ export const TERMS=[
     "point": "ディスプレイなど発光する機器で用いられ、印刷のCMYKとは原理が異なる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "画面の赤・緑・青の光をすべて強くすると白く見え、すべて消すと黒く見える。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-74",
@@ -663,7 +850,9 @@ export const TERMS=[
     "point": "値を2倍にすると、ほかの条件が同じなら音声データ量も概ね2倍になる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "1秒間に8000回の割合で一定間隔に音を測るなら、標本化周波数は8000 Hzである。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-75",
@@ -672,7 +861,9 @@ export const TERMS=[
     "point": "n bitなら原則として2のn乗段階を表せる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "一つの標本値を4ビットで表すなら16段階、8ビットなら256段階を区別できる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-76",
@@ -681,7 +872,11 @@ export const TERMS=[
     "point": "UDP自体は同じ再送・順序制御を行わない。アプリ側で補う場合もある。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ファイル送信で一部が届かなければ、その部分をもう一度送る。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "荷物の受領確認を取り、足りなければ再配達する宅配便。",
+    "analogyNote": "たとえは確認と再送の役割を表すもの。通信内容の意味が正しいことまで保証するわけではない。"
   },
   {
     "id": "term-77",
@@ -690,7 +885,9 @@ export const TERMS=[
     "point": "遅延を抑えたい音声通話などで用いられることがあるが、用途側で別の制御を行う場合もある。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "オンライン通話では、遅れて届く音を待つより、次の音を続けて再生する設計に用いられることがある。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-78",
@@ -699,7 +896,9 @@ export const TERMS=[
     "point": "HTTPSは暗号化などにTLSを利用する。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ブラウザがWebサーバへページを要求し、HTMLなどを受け取る。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-79",
@@ -708,7 +907,9 @@ export const TERMS=[
     "point": "無線LANもLANの一種であり、LANとWi-Fiは同義ではない。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "家庭のルータにつながったPC、スマートフォン、プリンタが同じネットワークを作る。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-80",
@@ -717,7 +918,9 @@ export const TERMS=[
     "point": "インターネットは世界規模のネットワークの集合体。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学校の校内LANから、通信事業者の回線を通して遠方のサービスへ接続する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-81",
@@ -726,7 +929,10 @@ export const TERMS=[
     "point": "宛先などの制御情報が付加される。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "大きな動画データを小さなまとまりに分けてネットワークへ送る。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "長い荷物を番号付きの複数の小包へ分ける。"
   },
   {
     "id": "term-82",
@@ -735,7 +941,10 @@ export const TERMS=[
     "point": "各パケットが異なる経路を通る場合もあり、受信側で元のデータへ組み立てる。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "複数の利用者のパケットが同じ通信回線を順番に共有する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "一人が道路を占有せず、多くの車が同じ道路を利用する。"
   },
   {
     "id": "term-83",
@@ -744,7 +953,10 @@ export const TERMS=[
     "point": "家庭用ルータは無線LANアクセスポイントなど複数の機能を兼ねることが多い。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "家庭内LANからインターネット側へ、宛先に応じてデータを送り出す。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "交差点で宛先を見て進む道を選ぶ案内役。"
   },
   {
     "id": "term-84",
@@ -753,7 +965,9 @@ export const TERMS=[
     "point": "DNSによってIPアドレスなどの情報と対応づけられる。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学校サイトのURLに含まれる、組織を表す読みやすい名前。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-85",
@@ -762,7 +976,9 @@ export const TERMS=[
     "point": "ドメイン名はURLを構成する一部分。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ブラウザのアドレス欄に、通信方法、ドメイン名、ページの場所などが表示される。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-86",
@@ -771,7 +987,10 @@ export const TERMS=[
     "point": "Web閲覧ではブラウザがクライアント、Webサイト側のコンピュータがサーバになる。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒端末が課題一覧を要求し、学習サービスのサーバが結果を返す。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "注文する客と、注文に応じて提供する店に役割を分ける。"
   },
   {
     "id": "term-87",
@@ -780,7 +999,10 @@ export const TERMS=[
     "point": "自分の端末内だけで処理・保存しているとは限らない。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "端末を替えても、同じアカウントでオンライン上の文書を編集できる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "自宅に設備を全部持たず、必要なときに外部の設備を借りる。"
   },
   {
     "id": "term-88",
@@ -789,7 +1011,10 @@ export const TERMS=[
     "point": "完全性・可用性と合わせて情報セキュリティの三要素。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "成績データを、権限を持つ教職員だけが閲覧できるようにする。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "鍵を持つ人だけが開けられる保管庫。"
   },
   {
     "id": "term-89",
@@ -798,7 +1023,9 @@ export const TERMS=[
     "point": "アクセス制御や改ざん検知などが関係する。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "提出後の答案が勝手に書き換えられていないことを確認できる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-90",
@@ -807,7 +1034,10 @@ export const TERMS=[
     "point": "障害対策、冗長化、バックアップなどが関係する。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "災害や機器故障が起きても、必要な学校システムを利用し続けられるようにする。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "必要なときに開いている図書館。"
   },
   {
     "id": "term-91",
@@ -816,7 +1046,9 @@ export const TERMS=[
     "point": "本人確認を行う認証とは目的が異なる。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "公衆Wi-Fi上でも、通信内容を第三者に読まれにくい形に変える。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-92",
@@ -825,7 +1057,9 @@ export const TERMS=[
     "point": "URL、送信元、緊急性をあおる表現を確認する。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "「至急確認」と書かれた偽メールから、本物そっくりのログイン画面へ誘導される。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-93",
@@ -834,7 +1068,10 @@ export const TERMS=[
     "point": "認証で本人を確認し、認可で許された操作かを判断する流れと関係する。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒は自分の成績だけ、担任は担当クラスの成績を閲覧できるようにする。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "部屋ごとに入れる人を鍵で制限する。"
   },
   {
     "id": "term-94",
@@ -843,16 +1080,21 @@ export const TERMS=[
     "point": "認証は「誰か」、認可は「何をしてよいか」を扱う。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ログイン後、管理者だけに利用者追加の操作を許可する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "本人確認後に、持っているチケットに応じて入れる場所を決める。"
   },
   {
     "id": "term-95",
     "term": "ハッシュ化",
     "definition": "入力データから一定の計算で固定長の値を求める処理。",
-    "point": "暗号化と異なり、ハッシュ値から元のデータを復元することを目的としない。",
+    "point": "暗号化のように、得られた値から元のデータを復号するための処理ではない。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "配布元が示したファイルのハッシュ値と、受け取ったファイルから計算した値を照合する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-96",
@@ -861,7 +1103,10 @@ export const TERMS=[
     "point": "処理は比較的高速だが、通信相手へ鍵を安全に渡す方法が課題となる。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "通信データ本体を、送受信者が共有する同じ鍵で暗号化・復号する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "同じ合鍵で閉めて開ける箱。"
   },
   {
     "id": "term-97",
@@ -870,7 +1115,11 @@ export const TERMS=[
     "point": "共通鍵の受け渡しやデジタル署名などに利用される。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "受信者の公開鍵で暗号化し、対応する秘密鍵で復号する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "誰でも閉められるが、持ち主だけが開けられる錠前。",
+    "analogyNote": "たとえは暗号化・復号での鍵の役割を表すためのもの。署名の仕組みまで同じ手順として扱わない。"
   },
   {
     "id": "term-98",
@@ -879,7 +1128,9 @@ export const TERMS=[
     "point": "内容を秘密にする暗号化とは主な目的が異なる。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "配布されたファイルについて、署名者との対応や、署名後に内容が変わっていないことを確かめる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-99",
@@ -888,7 +1139,9 @@ export const TERMS=[
     "point": "通信先の確認に使う。証明書だけで、掲載内容や取引の安全性まで保証するわけではない。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "ブラウザが、接続先のドメイン名などと公開鍵の対応を、認証局の証明を基に確かめるために使う。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-100",
@@ -897,7 +1150,9 @@ export const TERMS=[
     "point": "HTTPSはHTTPをTLSで保護した通信。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "HTTPSのサイトで、ブラウザとサーバ間の通信を保護する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-101",
@@ -906,7 +1161,10 @@ export const TERMS=[
     "point": "導入するだけですべての攻撃を防げるわけではない。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "外部から校内ネットワークへの不要な通信を規則に基づいて遮断する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "建物の入口で通行許可を確認する警備員。"
   },
   {
     "id": "term-102",
@@ -915,7 +1173,9 @@ export const TERMS=[
     "point": "ウイルス、ワーム、ランサムウェアなどを含む上位概念。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "不審な添付ファイルを開き、端末内のデータが盗まれたり暗号化されたりする。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-103",
@@ -924,7 +1184,9 @@ export const TERMS=[
     "point": "同じ端末内のコピーだけでは、端末故障時に同時に失うおそれがある。",
     "category": "セキュリティ",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "写真や教材データを、端末とは別の保存先にも定期的に複製する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-104",
@@ -933,7 +1195,11 @@ export const TERMS=[
     "point": "都合のよい対象だけを選ぶ抽出との違いを見る。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "全校生徒へ番号を付け、乱数で対象の100人を選ぶ。よく知っている人だけを選ぶ方法とは異なる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "箱の中を見ずに、よく混ぜたくじを引く。",
+    "analogyNote": "どの対象が、どのような確率で選ばれるかを決める必要がある。単に思い付きで選ぶことではない。"
   },
   {
     "id": "term-105",
@@ -942,7 +1208,9 @@ export const TERMS=[
     "point": "全数調査ともいい、費用や時間が大きくなりやすい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "国勢調査のように、対象となる全員・全世帯を調べる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-106",
@@ -951,7 +1219,9 @@ export const TERMS=[
     "point": "可能な計算や代表値が尺度によって異なる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "満足度の順位と身長の数値では、意味のある計算が異なる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-107",
@@ -960,7 +1230,10 @@ export const TERMS=[
     "point": "外れ値の影響を受けやすい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "クラス全員の得点合計を人数で割って求める。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "全員の量をいったん集め、同じ量ずつ分け直した値。"
   },
   {
     "id": "term-108",
@@ -969,7 +1242,9 @@ export const TERMS=[
     "point": "最も多く現れる値が複数ある場合もある。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "アンケートで最も多く選ばれた回答や、最も多い靴のサイズ。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-109",
@@ -978,7 +1253,9 @@ export const TERMS=[
     "point": "単位が元データの二乗になる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "データ2、4の平均は3。平均との差−1と1を二乗して平均すると、分散は1になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-110",
@@ -987,7 +1264,9 @@ export const TERMS=[
     "point": "すべての値が等しいときは0。大きいほど散らばりが大きい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "分散が9なら標準偏差は3。すべての値が等しいデータでは、分散も標準偏差も0になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-111",
@@ -996,7 +1275,9 @@ export const TERMS=[
     "point": "中央50％の散らばりを表し、外れ値の影響を受けにくい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "第1四分位数が8、第3四分位数が18なら、四分位範囲は18−8＝10になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-112",
@@ -1005,7 +1286,10 @@ export const TERMS=[
     "point": "都合の悪い値を恣意的に削除することではない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "「2026/8/25」「2026-08-25」のような日付表記を統一し、重複行や入力誤りを確認する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "分析前にデータを掃除して、扱いやすい状態に整える。"
   },
   {
     "id": "term-113",
@@ -1014,7 +1298,9 @@ export const TERMS=[
     "point": "棒グラフとは異なり、階級の境界や幅が分布の見え方に影響する。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "テスト得点を10点刻みの階級に分け、人数の分布を見る。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-114",
@@ -1023,7 +1309,9 @@ export const TERMS=[
     "point": "実数だけでなく、行割合・列割合を見ることで比較しやすくなる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学年別と回答別を組み合わせ、賛成した割合を比較する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-115",
@@ -1032,7 +1320,9 @@ export const TERMS=[
     "point": "観測範囲から大きく外れた外挿では、予測の信頼性が低くなりやすい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "気温から飲料の売上を予測するため、散布図へ傾向を表す直線を引く。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-116",
@@ -1041,7 +1331,9 @@ export const TERMS=[
     "point": "相関係数が大きいだけで因果関係があるとは判断できない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "暑さがアイスの売上と水難事故の両方に影響すると、売上が事故の原因でなくても二つがともに増える場合がある。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-117",
@@ -1050,7 +1342,9 @@ export const TERMS=[
     "point": "第三の変数があるだけで、必ず交絡が生じるわけではない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "運動時間と健康状態を比べるとき、年齢が両方に影響し、関係の解釈に関わっている可能性を検討する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-118",
@@ -1059,7 +1353,10 @@ export const TERMS=[
     "point": "すべてを再現するのではなく、目的に合う要素を残す。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "校内の人の移動を考えるため、廊下を線、教室を点として表す。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "現実から必要な部分だけを取り出した設計図。"
   },
   {
     "id": "term-119",
@@ -1068,7 +1365,10 @@ export const TERMS=[
     "point": "結果はモデルの仮定に依存する。現実の記録と比較し検証する。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "感染の広がりや待ち行列を、条件を変えながらコンピュータ上で試す。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "本番の代わりに模型の世界で何度も実験する。"
   },
   {
     "id": "term-120",
@@ -1077,7 +1377,9 @@ export const TERMS=[
     "point": "表計算の表と見た目は似るが、重複や整合性を管理する考え方が異なる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒表と貸出表を学籍番号で関連づけ、図書の貸出状況を管理する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-121",
@@ -1086,7 +1388,11 @@ export const TERMS=[
     "point": "同じ値の重複や空値を許さないように設定する。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒表で、同姓同名でも識別できるよう、重複しない学籍番号を各行の識別に使う。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "各行に一つだけ付ける重複しない名札。",
+    "analogyNote": "一つの列だけでなく、複数の項目の組合せを主キーにする場合もある。"
   },
   {
     "id": "term-122",
@@ -1095,7 +1401,9 @@ export const TERMS=[
     "point": "著作権のうち財産権とは異なり、他人へ譲渡できない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "作品を公表するときの名前の表示や、意に反する改変について、作者の人格的な利益を考える。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-123",
@@ -1104,7 +1412,9 @@ export const TERMS=[
     "point": "学校内で作った資料でも、Web公開や動画配信では公衆送信権などを検討する。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学校で作った資料を一般公開する際、含まれる他者の著作物をネットへ送信する権利についても確認する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-124",
@@ -1113,7 +1423,9 @@ export const TERMS=[
     "point": "著作権のように創作しただけで自動的に発生するものではない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "新しい仕組みを発明した人が出願し、審査を経て登録を受ける。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-125",
@@ -1122,7 +1434,9 @@ export const TERMS=[
     "point": "発明を守る特許権とは、保護する対象が異なる。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "商品のロゴやサービス名を登録し、他社の商品と区別できるようにする。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-126",
@@ -1131,7 +1445,10 @@ export const TERMS=[
     "point": "分類の基準をそろえ、同じ階層に性質の異なる項目を混在させない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "学校サイトを「学校生活→行事→文化祭」のような上下関係で整理する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "大見出しの中に小見出しを入れる、入れ子の引き出し。"
   },
   {
     "id": "term-127",
@@ -1140,7 +1457,10 @@ export const TERMS=[
     "point": "発想を広げるのに向くが、集合の包含関係を厳密に表す図ではない。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "文化祭という中心語から、展示・広報・会計などの考えを枝分かれさせる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "一つの幹から考えの枝を伸ばす木。"
   },
   {
     "id": "term-128",
@@ -1149,7 +1469,9 @@ export const TERMS=[
     "point": "円が重なる見た目だけでなく、それぞれの領域が何を表すかを確認する。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "運動部に所属する人と文化部に所属する人の重なりを表す。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-129",
@@ -1158,7 +1480,9 @@ export const TERMS=[
     "point": "魚の骨に似た形からフィッシュボーン図とも呼ばれる。",
     "category": "情報社会",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "遅刻が増えた原因を、生活・交通・学校などに分けて掘り下げる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-130",
@@ -1167,7 +1491,9 @@ export const TERMS=[
     "point": "保存を繰り返すと画質が低下することがあり、透過表現には通常向かない。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "スマートフォンで撮った写真を、比較的小さい容量で保存する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-131",
@@ -1176,7 +1502,9 @@ export const TERMS=[
     "point": "図や文字を含む画像に向くが、写真ではJPEGより容量が大きくなることがある。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "背景を透明にした学校ロゴや、文字の入った図を保存する。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-132",
@@ -1185,7 +1513,9 @@ export const TERMS=[
     "point": "保存を担当する記憶装置とは役割が異なる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "アプリの命令に従い、計算や装置の制御を進める。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-133",
@@ -1194,7 +1524,11 @@ export const TERMS=[
     "point": "一般的なRAMは揮発性で、電源を切ると内容が失われる。",
     "category": "デジタル化",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "編集中の文書や、起動中のアプリが使うデータを一時的に保持する。ファイルを残すには別途保存する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成",
+    "analogy": "作業中の物を広げる机。作業するための場所と、保管する棚を分けて考える。",
+    "analogyNote": "机が広いことと計算の速さは別。処理速度はCPUなど、ほかの条件にも左右される。"
   },
   {
     "id": "term-134",
@@ -1203,7 +1537,9 @@ export const TERMS=[
     "point": "受信やサーバ上のメール管理に用いるIMAPとは役割が異なる。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "メールアプリから送信したメールを、相手側のメールサーバへ届ける。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-135",
@@ -1212,7 +1548,9 @@ export const TERMS=[
     "point": "メールを端末へ受信する方式の一つで、送信には主にSMTPを用いる。",
     "category": "ネットワーク",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "PCで既読にしたメールが、スマートフォンでも既読になる。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-136",
@@ -1221,7 +1559,11 @@ export const TERMS=[
     "point": "標本数だけでなく、偏りの少ない標本の選び方が重要。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "全校生徒の一部へアンケートし、学校全体の傾向を推測する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "鍋全体を調べる代わりに、一さじを味見して全体の味を考える。",
+    "analogyNote": "一さじなら必ず全体を代表できるわけではない。偏りを抑えた選び方が重要になる。"
   },
   {
     "id": "term-137",
@@ -1230,7 +1572,9 @@ export const TERMS=[
     "point": "回答数が多くても、特定の層が答えていなければ偏ることがある。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "忙しい人ほど調査へ回答せず、回答者だけを見ると余暇が多く見える。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-138",
@@ -1239,7 +1583,10 @@ export const TERMS=[
     "point": "偶然によるばらつきとは異なり、方法や対象の選び方を見直す必要がある。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "昼休みに図書館にいる生徒だけへ読書量を尋ねる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "測定結果をいつも同じ方向へ傾ける、ゆがんだ定規。"
   },
   {
     "id": "term-139",
@@ -1248,7 +1595,10 @@ export const TERMS=[
     "point": "血液型や所属クラスが例で、番号を付けても数値計算には意味がない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "クラスをA・B・Cで分類したり、血液型を記録したりする。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "分類用の名札であり、番号の大小に意味はない。"
   },
   {
     "id": "term-140",
@@ -1257,7 +1607,11 @@ export const TERMS=[
     "point": "満足度の「不満・普通・満足」などが例。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "満足度を「低い・普通・高い」の順に記録する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "順位は分かるが、段と段の間隔は分からない階段。",
+    "analogyNote": "順序は比較できても、隣り合う段の差が等しいとは限らない。"
   },
   {
     "id": "term-141",
@@ -1266,7 +1620,10 @@ export const TERMS=[
     "point": "摂氏温度では差は比較できるが、20℃が10℃の2倍の温かさとはいえない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "10℃と20℃の差は、20℃と30℃の差と同じ10℃。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "目盛の間隔は等しいが、0が量の不在とは限らない物差し。"
   },
   {
     "id": "term-142",
@@ -1275,7 +1632,10 @@ export const TERMS=[
     "point": "身長・質量・時間などが例で、「2倍」という比較ができる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "10kgと20kgを比べ、20kgは10kgの2倍といえる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "0から量を測る物差し。差に加え、何倍かも比較できる。"
   },
   {
     "id": "term-143",
@@ -1284,7 +1644,10 @@ export const TERMS=[
     "point": "生徒表なら、一人の生徒についてまとめた一行がレコード。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒番号・氏名・学年を一人分ずつ一行にまとめる。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "表の中にある、一件分の横長カード。"
   },
   {
     "id": "term-144",
@@ -1293,7 +1656,10 @@ export const TERMS=[
     "point": "氏名・学年・出席番号など、一つ一つの項目がフィールド。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "生徒表の「氏名」列や「学年」列。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "すべてのレコードに共通する縦方向の項目。"
   },
   {
     "id": "term-145",
@@ -1302,7 +1668,10 @@ export const TERMS=[
     "point": "実測値75、予測値70なら残差は5。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "予測得点が70点で実際が75点なら、実測値－予測値は5点。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "予測線と実際の点との、縦方向のずれ。"
   },
   {
     "id": "term-146",
@@ -1311,7 +1680,10 @@ export const TERMS=[
     "point": "観測範囲内の内挿より不確実性が高く、傾向が続くとは限らない。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "10～30℃の売上データから、40℃の売上を予測する。",
+    "exampleSource": "夏期講習の具体例を基に再構成",
+    "analogy": "地図の描かれていない外側まで道が続くと仮定する予測。"
   },
   {
     "id": "term-147",
@@ -1320,7 +1692,9 @@ export const TERMS=[
     "point": "両端の二つの値だけで決まるため、外れ値の影響を受けやすい。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "得点の最大が90、最小が40なら、範囲は50。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-148",
@@ -1329,7 +1703,9 @@ export const TERMS=[
     "point": "軸の単位や目盛とは役割が異なる。",
     "category": "データ活用",
     "core": false,
-    "source": "夏期講習の用語集"
+    "source": "夏期講習の用語集",
+    "example": "グラフの青線が今年、灰色線が昨年を表すことを示す。",
+    "exampleSource": "夏期講習の具体例を基に再構成"
   },
   {
     "id": "term-149",
@@ -1338,7 +1714,9 @@ export const TERMS=[
     "point": "手順は一通りとは限らず、正しさや効率も検討する。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "数5、9、4を順に比較し、それまでの最大値を残すという手順で、最大値9を求める。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-150",
@@ -1347,7 +1725,9 @@ export const TERMS=[
     "point": "コードを読むときは、上から実行順を追う。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "得点を受け取り、60点以上なら「合格」と表示する手順を、実行できるコードとして記述する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-151",
@@ -1356,7 +1736,9 @@ export const TERMS=[
     "point": "演算子や関数、配列の開始番号は問題文の指定に従う。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "「i を 1 から 3 まで繰り返す」の内側に表示する(i)を置き、1、2、3の順に表示する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-152",
@@ -1365,7 +1747,9 @@ export const TERMS=[
     "point": "更新前と更新後の値を分けて記録する。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "x = 3の後にx = x + 2を実行し、xに保存していた3を5へ変更する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-153",
@@ -1374,7 +1758,9 @@ export const TERMS=[
     "point": "代入の = と、等しいかを比較する == を区別する。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "x + 2の+は加算、x >= 60の>=は比較、x % 2の%は余りを求める操作を表す。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-154",
@@ -1383,7 +1769,9 @@ export const TERMS=[
     "point": "境界値を含むかどうかで > と >= を使い分ける。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "tokutenが58のとき、tokuten >= 60という式の結果は偽になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-155",
@@ -1392,7 +1780,9 @@ export const TERMS=[
     "point": "同じ変数を続けて更新すると、前の行の結果が次の行で使われる。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "x = 3、x = x + 5、表示する(x)を上から一度ずつ実行し、8を表示する。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-156",
@@ -1401,7 +1791,9 @@ export const TERMS=[
     "point": "添字と要素の値を混同しない。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "Data = [5, 9, 4, 12]が添字0始まりなら、Data[2]で指定する要素の値は4である。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-157",
@@ -1410,7 +1802,9 @@ export const TERMS=[
     "point": "引数を取らない関数や、値を返さない処理もある。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "大きい方の値を返す関数fを用意すれば、f(4, 6)を呼び出して6を受け取れる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-158",
@@ -1419,16 +1813,20 @@ export const TERMS=[
     "point": "括弧内の順序や個数を確認する。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "大きい方の値を返す関数fで、f(4, 6)の4と6が、呼出し時に渡す引数である。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-159",
     "term": "戻り値",
     "definition": "関数が処理した結果として呼び出し元へ返す値。",
-    "point": "表示する関数のように、値を返さない処理もある。",
+    "point": "関数へ渡す引数と、関数から受け取る戻り値は別の役割である。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "大きい方の値を返す関数fで、f(4, 6)が呼出し元へ返す6が戻り値である。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-160",
@@ -1437,7 +1835,9 @@ export const TERMS=[
     "point": "頭の中だけで追わず、更新された値を書き残す。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "x = 3、x = x + 5の各行の実行後に、xの値を3→8と記録して追う。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-161",
@@ -1446,16 +1846,20 @@ export const TERMS=[
     "point": "結果だけでなく、最初に想定と違った行を探す。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "60点が合格になるはずのコードで不合格になったため、条件が> 60になっていないか調べて直す。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-162",
     "term": "二重ループ",
     "definition": "繰り返しの中に、別の繰り返しが入っている構造。",
-    "point": "二つの変数を同時に一つずつ動かすわけではない。",
+    "point": "外側の1回ごとに内側を最後まで行う。二つの変数が同時に1ずつ進むとは限らない。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "外側を2回、各回の内側を3回繰り返して表示すると、表示の回数は2×3＝6回になる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   },
   {
     "id": "term-163",
@@ -1464,6 +1868,8 @@ export const TERMS=[
     "point": "最大値と位置を求める場合は、両方を同時に更新する。",
     "category": "プログラミング",
     "core": false,
-    "source": "夏期講習のプログラミング用語集"
+    "source": "夏期講習のプログラミング用語集",
+    "example": "Data = [5, 9, 4, 12]を先頭から比べると、それまでの最大値は5→9→9→12と変わる。",
+    "exampleSource": "夏の題材を踏まえて見直し・作成"
   }
 ];
