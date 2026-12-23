@@ -1,0 +1,4 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {splitQuestions} from '../assets/answer-notes.mjs';
+for(const f of ['lesson3.html','lesson4.html']){const d=JSON.parse(fs.readFileSync(new URL('../'+f,import.meta.url),'utf8').match(/id="lesson-data">(.*?)<\/script>/s)[1]);for(const u of d.units){const s=splitQuestions(u.prompt);assert.equal(s.parts.length,3,u.id);assert.deepEqual(s.parts.map(p=>p.id),['1','2','3']);assert.equal(Object.keys(u.answerTemplates).length,3);assert.equal(u.prompt,u.printPrompt);for(const p of s.parts)assert.ok(u.answerTemplates[p.id]);}}
+assert.equal(splitQuestions('（1）予想。（2）（1）の予想を確認。（3）変更。').parts.length,3);assert.equal(splitQuestions('説明\n（1）予想。\n（2）（1）と比べる。\n（3）（2）の式を使う。').parts.length,3);
+console.log('PASS: 36 explicit prompts/templates, screen/print consistency, embedded question references do not add fields');
