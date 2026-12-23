@@ -5,3 +5,5 @@
 .quiz-range{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.quiz-range label{font-weight:650;font-size:.9rem}.quiz-range select{display:block;width:100%;min-height:44px;margin-top:6px;border:1px solid #aaa;background:white;padding:8px;font:inherit;font-weight:400}.quiz-main fieldset[hidden]{display:none!important}@media(max-width:600px){.quiz-range{grid-template-columns:1fr;gap:12px}}
 
 #question{white-space:pre-line}
+
+.mode-label{display:block;font-size:.95rem;font-weight:650}.mode-label select{display:block;min-height:44px;width:100%;margin-top:6px;padding:8px;background:#fff;border:1px solid #aaa;font:inherit}.question-material{white-space:pre-line;border-left:3px solid #aaa;padding:10px 14px;background:#f7f7f7}.question-code{white-space:pre-wrap;overflow-wrap:anywhere;tab-size:4;font-size:.92rem;line-height:1.8;background:#f5f5f5;padding:14px;border:1px solid #ccc}#feedback details{margin-top:12px}#feedback summary{cursor:pointer;min-height:40px;display:list-item}#feedback li{margin-bottom:10px}#feedback ol{padding-left:24px}
