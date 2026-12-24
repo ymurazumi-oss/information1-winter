@@ -1,4 +1,4 @@
-import {mountAnswerNotes} from './answer-notes.mjs?v=20261224-clear';
+import {mountAnswerNotes} from './answer-notes.mjs?v=20261225-forms';
 import {mountEditor,mountCatalogue} from './dncl-editor.mjs?v=20261222-expanded';import {setupPrint} from './print-handout.mjs?v=20261222-expanded';
 const data=JSON.parse(document.getElementById('lesson-data').textContent),$=s=>document.querySelector(s),content=$('#unit-content'),memory=new Map();const allUnits=data.units;let unit=0,editor=null,catalogue=null,ended=false;const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function readMemo(id){try{return localStorage.getItem('winter-answer-v10:'+id)||'';}catch{return '';}}
